@@ -1,0 +1,577 @@
+instruction,input,response,category
+BT ambarından SOT çıkışı nasıl yapılır?,SOT işlemi yapıyorum,"Satın alma yönetimi modülüne girilir. “Ortak” kısmından “Satınalma ön talepleri(Tümü)” bölümüne tıklanır. Sol üst köşeden Satınalma ön talebi Yeni butonuna basılır. Açılan sekmede talep türü alanında “malzeme talebi”, ürünler bilgi işlem ambarından çıkacağı için talep tipi alanında “ambardan talep”, talep edilen departman alanında “satınalma” seçilir. Açılan SOT’lar tesis koduna göre ambarı 22 Bilgi İşlem Ambarı olacak şekilde açılmalıdır. Verilen ürün ne kadar ise ambardan karşılanacak miktar kısmına o rakam yazılır. Daha sonra sol kutucuktan ilgili satırlar seçilir ve üst kısımda bulunan “ambardan karşıla” butonuna basılır. Ambardan karşıla butonundan sonra işlem onaylanır ve Teslim alan kişi alanına, ürün kime teslim edilecek ise o kişinin ismi gelir “OK”a basılır ve SOT çıkışı tamamlanmış olur.",SOT_Islemleri
+Satın alma yönetimi modülünde SOT işlemi için hangi bölüme tıklanır?,SOT işlemi yapıyorum,Ortak kısmından Satınalma ön talepleri(Tümü) bölümüne tıklanır.,SOT_Islemleri
+Yeni satınalma ön talebi nasıl oluşturulur?,İşlem adımlarını öğrenmek istiyorum,Sol üst köşeden Satınalma ön talebi Yeni butonuna basılır.,SOT_Islemleri
+BT ambarından ürün çıkışı için talep türü alanına ne yazılır?,Ambar işlemi yapacağım,Talep türü alanında malzeme talebi seçilir.,Stok_Yonetimi
+Bilgi işlem ambarından ürün çıkacağı için talep tipi ne olmalıdır?,Ambar işlemi yapacağım,Talep tipi alanında ambardan talep seçilir.,Stok_Yonetimi
+SOT açarken talep edilen departman alanına ne seçilir?,SOT işlemi yapıyorum,Talep edilen departman alanında satınalma seçilir.,SOT_Islemleri
+BT ambarından açılan SOT'larda hangi ambar kodu kullanılır?,SOT işlemi yapıyorum,Açılan SOT'lar tesis koduna göre ambarı 22 Bilgi İşlem Ambarı olacak şekilde açılmalıdır.,SOT_Islemleri
+Bilgi İşlem Ambarının ambar kodu kaçtır?,Ambar işlemi yapacağım,22'dir.,Stok_Yonetimi
+Ambardan karşılanacak miktar nasıl belirlenir?,Ambar işlemi yapacağım,Verilen ürün ne kadar ise ambardan karşılanacak miktar kısmına o rakam yazılır.,Stok_Yonetimi
+Miktar girildikten sonra hangi işlem yapılır?,Ambardan karşılanacak miktar girildi,Sol kutucuktan ilgili satırlar seçilir ve üst kısımda bulunan ambardan karşıla butonuna basılır.,Stok_Yonetimi
+Ambardan karşıla butonuna bastıktan sonra ne yapılır?,Ambar işlemi yapacağım,Ambardan karşıla butonundan sonra işlem onaylanır.,Stok_Yonetimi
+Teslim alan kişi bilgisi nasıl girilir?,İşlem onaylandı,"Teslim alan kişi alanına, ürün kime teslim edilecek ise o kişinin ismi gelir.",Genel
+SOT çıkışını tamamlamak için son adım nedir?,Teslim alan kişi bilgisi geldi,OK'a basılır ve SOT çıkışı tamamlanmış olur.,SOT_Islemleri
+BT ambarından SOT çıkışı sürecini baştan sona anlat,SOT işlemi yapıyorum,"Satın alma yönetimi modülüne girilir. Ortak kısmından Satınalma ön talepleri(Tümü) bölümüne tıklanır. Sol üst köşeden Yeni butonuna basılır. Talep türü malzeme talebi, talep tipi ambardan talep, talep edilen departman satınalma seçilir. Ambar 22 Bilgi İşlem Ambarı olarak ayarlanır. Miktar girilir, satırlar seçilir ve ambardan karşıla butonuna basılır. İşlem onaylanır, teslim alan kişi bilgisi gelir ve OK ile işlem tamamlanır.",SOT_Islemleri
+SOT açarken hangi üç temel alan doldurulmalıdır?,SOT işlemi yapıyorum,"Talep türü alanında malzeme talebi, talep tipi alanında ambardan talep, talep edilen departman alanında satınalma seçilmelidir.",SOT_Islemleri
+E-Mutabakat alanına yeni kullanıcı nasıl eklenir?,İşlem adımlarını öğrenmek istiyorum,İlk önce finans veya muhasebe şefliklerinin Kolay Mutabakat firması ile irtibata geçerek API Key ve API Pin alması gerekmektedir. Daha sonra Genel Muhasebe modülüne girilir ve Sağ tarafta bulunan “Dönemsel” başlığı altındaki “Kurulum” alanında “Entegrasyon Parametrelerine” tıklanır. Karşımıza çıkan formda iletilen bilgileri girerek gerekli tanımlamalar yapılır.,Mali_Islemler
+E-Mutabakat entegrasyonu için hangi modüle girilir?,API Key ve API Pin alındı,Genel Muhasebe modülüne girilir.,Mali_Islemler
+Genel Muhasebe modülünde entegrasyon parametreleri nerede bulunur?,,Sağ tarafta bulunan Dönemsel başlığı altındaki Kurulum alanında Entegrasyon Parametrelerine tıklanır.,Mali_Islemler
+E-Mutabakat için API bilgileri nereye girilir?,Entegrasyon Parametreleri ekranındayım,Karşımıza çıkan formda iletilen bilgileri girerek gerekli tanımlamalar yapılır.,Entegrasyonlar
+E-Mutabakat entegrasyonu kurulumu adımlarını sırala,,"Finans veya muhasebe şeflikleri Kolay Mutabakat firmasından API Key ve API Pin alır. Genel Muhasebe modülüne girilir, Dönemsel başlığı altındaki Kurulum alanında Entegrasyon Parametrelerine tıklanır. İletilen API bilgileri forma girilerek tanımlamalar yapılır.",Mali_Islemler
+Kolay Mutabakat firması ile hangi şeflikler irtibata geçmelidir?,,Finans veya muhasebe şeflikleri Kolay Mutabakat firması ile irtibata geçmelidir.,Mali_Islemler
+Batch nedir?,,"Batch, zamana bağlı olarak belirli bir amaç için çalışan kod kümesidir.",Sistem_Ayarlari
+Batch ne için kullanılır?,,"Bu işlem, sistemde otomatik olarak gerçekleştirilen görevleri yönetmek veya düzenlemek için kullanılır.",Sistem_Ayarlari
+Batch düzenleme için hangi modüle girilir?,,Batch düzenleme işlemi yapmak için Sistem Yönetimi modülüne girilir.,Sistem_Ayarlari
+Sistem Yönetimi modülünde Toplu İşler seçeneği nerede bulunur?,,Sorgulamalar alanı altında yer alan Toplu İşler seçeneği açılır.,Genel
+Batch düzenlemede ilk adım nedir?,Toplu İşler ekranındayım,Düzenlenmek istenen batch listede bulunur ve üzerine tıklanır.,Sistem_Ayarlari
+Batch üzerine tıkladıktan sonra hangi seçenek seçilir?,,Ardından Görevleri Görüntüle seçeneği seçilir.,Sistem_Ayarlari
+Batch düzenlemede ClassName bilgisi nereden kopyalanır?,Görevleri Görüntüle seçildi,Açılan ekranda ClassName alanındaki isim kopyalanır.,Sistem_Ayarlari
+Tablolar alanına geçmek için hangi tuşlara basılır?,,Klavyeden Ctrl + D tuşlarına basılarak Tablolar alanına geçilir.,Genel
+Ctrl + D kısayolu ne işe yarar?,Batch düzenleme yapıyorum,Tablolar alanına geçiş yapmak için kullanılır.,Genel
+Classes bölümünde kopyalanan class adı bulunduktan sonra ne yapılır?,,"İlgili class bulunduğunda, üzerine sağ tıklanır ve View Code seçeneğiyle batch kodu görüntülenir.",Sistem_Ayarlari
+Batch kodunu görüntülemek için hangi menü seçeneği kullanılır?,Class üzerine sağ tıklandı,View Code seçeneği kullanılır.,Sistem_Ayarlari
+Batch kodunda düzenlenecek alan nerede bulunur?,Batch kodu açıldı,Sol taraftaki sendmail alanından ilgili kod satırları bulunur ve içerik düzenlenir.,Sistem_Ayarlari
+Batch düzenleme sürecini detaylı olarak açıkla,,"Sistem Yönetimi modülüne girilir, Sorgulamalar altından Toplu İşler açılır. Düzenlenecek batch bulunur ve Görevleri Görüntüle seçilir. ClassName kopyalanır. Ctrl + D ile Tablolar alanına geçilir. Classes altında kopyalanan class adı aranır, sağ tık ile View Code seçilir. Açılan kodda sol taraftaki sendmail alanından ilgili satırlar bulunur ve düzenlenir.",Sistem_Ayarlari
+Batch düzenlemede hangi sırayla işlemler yapılır?,,Sistem Yönetimi → Sorgulamalar → Toplu İşler → Batch seç → Görevleri Görüntüle → ClassName kopyala → Ctrl + D → Classes → View Code → sendmail düzenle.,Sistem_Ayarlari
+Mali dönem nedir?,Mali işlem yapıyorum,Her ay bir mali dönem olarak kabul edilir.,Mali_Islemler
+Mali dönem kapanışında hangi işlemler yapılır?,Mali işlem yapıyorum,"Ay sonunda, şirketin mali dönem kapanışı gerçekleştirilir. Bu süreçte satın alma birimi fatura girişlerini yapar, üretim emirleri kapatılır ve mali işler birimi gerekli işlemleri tamamlar.",Mali_Islemler
+Satın alma birimi mali dönem kapanışında ne yapar?,Mali işlem yapıyorum,Satın alma birimi fatura girişlerini yapar.,Mali_Islemler
+Mali dönem kapanışında üretim emirleri ne olur?,Mali işlem yapıyorum,Üretim emirleri kapatılır.,Mali_Islemler
+Mali işler birimi dönem kapanışında ne yapar?,Mali işlem yapıyorum,Mali işler birimi gerekli işlemleri tamamlar.,Mali_Islemler
+Mali dönem ne zaman kapatılır?,Mali işlem yapıyorum,"Tüm adımlar tamamlandıktan sonra, ilgili aya ait mali dönem kapatılır.",Mali_Islemler
+Dönem kapandıktan sonra hangi işlemler yapılamaz?,,Dönem kapandıktan sonra hem o aya hem de önceki dönemlere ait herhangi bir işlem yapılamaz.,Mali_Islemler
+Mali dönem kapatma uygulamasının amacı nedir?,Mali işlem yapıyorum,Geçmiş dönemlere müdahale edilmesini önleyerek mali tutarlılığı ve veri bütünlüğünü korumaktır.,Mali_Islemler
+Dönem açma işlemi için kullanıcıya nasıl yetki verilir?,İşlem adımlarını öğrenmek istiyorum,Sistem Yönetimi modülünden Ortak başlığı altındaki Kullanıcı Grupları bölümünden MaliTakvim grubuna ilgili kullanıcı eklenir.,Mali_Islemler
+MaliTakvim grubu ne için kullanılır?,Mali işlem yapıyorum,Dönem açma veya kapama işlemlerini yapabilmek için gerekli yetkilendirmeyi sağlar.,Mali_Islemler
+Mali dönem işlemleri için hangi modüle girilir?,Kullanıcı MaliTakvim grubuna eklendi,Genel Muhasebe modülüne girilir.,Mali_Islemler
+Genel Muhasebe modülünde dönem işlemleri için hangi bölüme gidilir?,,Kurulum başlığı altındaki Genel Muhasebe bölümüne girilir.,Mali_Islemler
+Mali dönem işlemlerinin yapıldığı ekran hangisidir?,Mali işlem yapıyorum,Muhasebe Dönemleri seçeneği tıklanır.,Mali_Islemler
+Muhasebe Dönemleri ekranında ilk olarak ne seçilir?,,Öncelikle takvimden ilgili yıl seçilir ve hata alınan dönemin üzerine gelinir.,Mali_Islemler
+Dönem açmak için hangi seçenek işaretlenir?,Muhasebe Dönemleri ekranındayım,"Eğer dönem açılmak isteniyorsa, Tümü seçeneği işaretlenmelidir.",Mali_Islemler
+Dönem kapatmak için hangi seçenek kullanılır?,Muhasebe Dönemleri ekranındayım,"Dönem kapatılmak isteniyorsa, Hiçbiri seçeneği kullanılmalıdır.",Mali_Islemler
+Sadece belirli kullanıcı gruplarının döneme kayıt atması için ne yapılır?,Muhasebe Dönemleri ekranında seçim yapacağım,"Sadece belirli kullanıcı gruplarının ilgili döneme kayıt atması isteniyorsa, Kullanıcı Grubu seçeneği seçilmelidir.",Mali_Islemler
+Dönem açma işleminde hangi üç seçenek vardır?,,"Tümü (dönem açmak için), Hiçbiri (dönem kapatmak için), Kullanıcı Grubu (belirli gruplar için).",Mali_Islemler
+Mali dönem açma sürecini adım adım anlat,Mali işlem yapıyorum,"Sistem Yönetimi modülünden Kullanıcı Grupları bölümünden ilgili kullanıcı MaliTakvim grubuna eklenir. Genel Muhasebe modülünden Kurulum altındaki Genel Muhasebe bölümüne girilir. Muhasebe Dönemleri seçilir, takvimden yıl seçilir ve dönem bulunur. Tümü seçeneği işaretlenerek dönem açılır.",Mali_Islemler
+Mali dönem kapama sürecini adım adım anlat,Mali işlem yapıyorum,"Sistem Yönetimi modülünden Kullanıcı Grupları bölümünden ilgili kullanıcı MaliTakvim grubuna eklenir. Genel Muhasebe modülünden Kurulum altındaki Genel Muhasebe bölümüne girilir. Muhasebe Dönemleri seçilir, takvimden yıl seçilir ve dönem bulunur. Hiçbiri seçeneği işaretlenerek dönem kapatılır.",Mali_Islemler
+Dönem işlemlerinde hangi modüller kullanılır?,,Sistem Yönetimi ve Genel Muhasebe modülleri kullanılır.,Mali_Islemler
+ERP talep formu açmak için hangi portal adresine gidilir?,,Tarayıcı üzerinden Portal İSTON adresine gidilir: https://portal.iston.istanbul/,Genel
+Portal İSTON'un adresi nedir?,,https://portal.iston.istanbul/,Tanimlar
+ERP talebi oluşturmak için hangi butona tıklanır?,Portal İSTON'a giriş yaptım,BT İstek Takip Sistemi butonuna tıklanır.,Genel
+ERP talep formu açarken kategori alanına ne seçilir?,BT İstek Takip Sistemi ekranındayım,Kategori alanı ERP olarak seçilmelidir.,Genel
+ERP talep formu açarken alt kategori alanına ne seçilir?,,Alt kategori alanı ise Axapta olarak seçilmelidir.,Genel
+ERP talep formunda hangi alanlar doldurulmalıdır?,Kategori ve alt kategori seçildi,Konu ve mesaj alanları talep içeriğine uygun şekilde doldurulur.,Genel
+Oluşturulan ERP taleplerini nasıl takip edebilirim?,İşlem adımlarını öğrenmek istiyorum,Sol menüde yer alan BT İstek Takip Sistemi → Mevcut Talepleri Görüntüle bölümüne girilir.,Genel
+Mevcut talepleri görüntüle bölümü nerede bulunur?,,Sol menüde yer alan BT İstek Takip Sistemi altında bulunur.,Genel
+Talep durumu nasıl görüntülenir?,Mevcut Talepleri Görüntüle bölümündeyim,Bu sayfadan daha önce oluşturulan taleplerin güncel durumu görüntülenebilir.,Genel
+ERP talebi oluşturma sürecini baştan sona anlat,,"Tarayıcıdan https://portal.iston.istanbul/ adresine gidilir. BT İstek Takip Sistemi butonuna tıklanır. Kategori ERP, alt kategori Axapta seçilir. Konu ve mesaj alanları doldurulur.",Genel
+ERP talep takip sürecini anlat,Talep oluşturuldu,Sol menüden BT İstek Takip Sistemi → Mevcut Talepleri Görüntüle'ye gidilir. Bu sayfadan daha önce oluşturulan taleplerin güncel durumu görüntülenebilir.,Genel
+BT İstek Takip Sistemi hangi kategorileri içerir?,,ERP kategorisi ve bu kategorinin altında Axapta alt kategorisi bulunur.,Genel
+Satınalma ön talebi nedir?,,Ambardan ürün çıkışı yapmak için oluşturulan talep formudur. SOT olarak kısaltılır.,SOT_Islemleri
+SOT kısaltması neyin açılımıdır?,SOT işlemi yapıyorum,Satınalma Ön Talebi.,SOT_Islemleri
+Ambardan talep ne demektir?,Ambar işlemi yapacağım,Ürünlerin ambardan karşılanacağını belirten talep tipidir.,Stok_Yonetimi
+Tesis koduna göre ambar seçimi neden önemlidir?,Ambar işlemi yapacağım,SOT'ların doğru ambardan açılmasını sağlar.,SOT_Islemleri
+API Key ve API Pin ne için gereklidir?,,E-Mutabakat entegrasyonu kurmak için Kolay Mutabakat firmasından alınan kimlik doğrulama bilgileridir.,Entegrasyonlar
+Entegrasyon Parametreleri ne işe yarar?,,Dış sistemlerle (E-Mutabakat gibi) entegrasyon kurmak için gerekli bilgilerin girildiği alandır.,Entegrasyonlar
+Toplu İşler nedir?,,Batch (toplu iş) görevlerinin listelendiği ve yönetildiği bölümdür.,Sistem_Ayarlari
+ClassName nedir?,Batch düzenleme yapıyorum,Batch görevinin kod sınıfının adıdır. Kodu görüntülemek için kullanılır.,Sistem_Ayarlari
+View Code seçeneği ne işe yarar?,,Seçilen class'ın kaynak kodunu görüntülemek için kullanılır.,Genel
+Sendmail alanı ne için kullanılır?,Batch kodu içindeyim,Batch işlemlerinde ilgili kod satırlarının bulunduğu alandır.,Sistem_Ayarlari
+Muhasebe Dönemleri ekranında neler yapılabilir?,,"Mali dönemleri açma, kapatma veya belirli kullanıcı gruplarına kısıtlama işlemleri yapılabilir.",Mali_Islemler
+Tümü seçeneği ne zaman işaretlenir?,,Mali dönem tüm kullanıcılara açılmak istendiğinde işaretlenir.,Mali_Islemler
+Hiçbiri seçeneği ne zaman kullanılır?,,Mali dönem kapatılmak istendiğinde kullanılır.,Mali_Islemler
+Kullanıcı Grubu seçeneği ne zaman tercih edilir?,,Sadece belirli kullanıcı gruplarının döneme işlem yapması istendiğinde tercih edilir.,Mali_Islemler
+BT İstek Takip Sistemi nedir?,,Portal üzerinden ERP ve diğer BT hizmetleri için talep oluşturma ve takip sistemidir.,Tanimlar
+Dönem kapanışı neden yapılır?,,O aya ait tüm mali işlemlerin tamamlandığını onaylamak ve dönemin değiştirilmesini engellemek için yapılır.,Mali_Islemler
+Faturası iptal edilmiş irsaliyeleri eşleştirme ekranına getirmek için kullanıcı hangi yetkiye sahip olmalıdır?,Fatura işlemi yapıyorum,Kullanıcının Sistem yöneticisi olması gerekir.,Stok_Yonetimi
+AOT ortamına nasıl giriş yapılır?,İşlem adımlarını öğrenmek istiyorum,CTRL + D tuşu ile AOT (Application Object Tree) ortamına giriş yapılır.,Sistem_Ayarlari
+AOT'nin açılımı nedir?,,Application Object Tree (Uygulama Nesne Ağacı),Sistem_Ayarlari
+Müşteri işlemleri için hangi tablo kullanılır?,Faturası iptal edilmiş irsaliye işlemi yapıyorum,CustPackingSlipTrans tablosu kullanılır.,Genel
+Satıcı işlemleri için hangi tablo kullanılır?,Faturası iptal edilmiş irsaliye işlemi yapıyorum,VendPackingSlipTrans tablosu kullanılır.,Genel
+İrsaliye kaydı tablolarda nasıl bulunur?,CustPackingSlipTrans veya VendPackingSlipTrans tablosundayım,"İlgili kayıt, irsaliye numarasına göre bulunur.",Stok_Yonetimi
+FullyMatched kolonu ne zaman değiştirilmelidir?,İlgili irsaliye kaydı bulundu,Satırlarda yer alan FullyMatched kolonu işaretliyse bu işaret kaldırılır ve değişiklikler kaydedilir.,Genel
+Müşteri için eşleştirme tablosu hangisidir?,,CustInvoicePackingSlipQuantityMatch tablosu kullanılır.,Genel
+Satıcı için eşleştirme tablosu hangisidir?,,VendInvoicePackingSlipQuantityMatch tablosu kullanılır.,Genel
+SourceDocumentLine alanı nereden kopyalanır?,,CustPackingSlipTrans veya VendPackingSlipTrans kaydının SourceDocumentLine alanındaki değer kopyalanır.,Genel
+Kopyalanan SourceDocumentLine değeri nereye yapıştırılır?,SourceDocumentLine değeri kopyalandı,PackingSlipSourceDocumentLine kolonundaki arama alanına yapıştırılır.,Genel
+Eşleşen kayıt bulunduktan sonra ne yapılmalıdır?,PackingSlipSourceDocumentLine'da arama yapıldı,Eşleşen kayıt bulunduktan sonra seçilir ve silinir.,Genel
+Faturası iptal edilmiş irsaliyeleri yeniden eşleştirme ekranına getirmek için ne yapılmalıdır?,Fatura işlemi yapıyorum,". CTRL + D tuşu ile AOT (Application Object Tree) ortamına giriş yapılır. “Data Dictionary” sekmesinden “Tables” sınıfına ulaşılır. Müşteri işlemleri için CustPackingSlipTrans, satıcı işlemleri için ise VendPackingSlipTrans tablosunda ilgili kayıt, irsaliye numarasına göre bulunur. Ardından satırlarda yer alan FullyMatched kolonu işaretliyse bu işaret kaldırılır ve değişiklikler kaydedilir. Sonrasında, müşteri için CustInvoicePackingSlipQuantityMatch, satıcı için ise VendInvoicePackingSlipQuantityMatch tablosu açılır. İlk adımda bulunan CustPackingSlipTrans veya VendPackingSlipTrans kaydının SourceDocumentLine alanındaki değer kopyalanır. Bu değer, PackingSlipSourceDocumentLine kolonundaki arama alanına yapıştırılır. Eşleşen kayıt bulunduktan sonra seçilir ve silinir. Bu işlemler tamamlandıktan sonra, irsaliye seçme ekranında ilgili irsaliyeler yeniden görüntülenecektir.",Stok_Yonetimi
+Data Dictionary sekmesinde hangi sınıfa ulaşılır?,AOT ortamındayım,Tables sınıfına ulaşılır.,Genel
+Amortisman nedir?,,"Amortisman, duran varlığın kullanım süresi boyunca maliyetinin parça parça gider olarak yazılmasıdır.",Mali_Islemler
+Amortisman gideri virman kayıtlarına nasıl erişilir?,İşlem adımlarını öğrenmek istiyorum,Enflasyon Muhasebesi modülünde yer alan Ortak menüsüne gidilir ve buradan Sabit Kıymet Enflasyon Amortisman Gider Virman seçeneği açılır.,Mali_Islemler
+Amortisman gider virman ekranında ilk olarak hangi butona basılır?,,Veri Topla butonu kullanılarak gerekli parametre tanımları yapılır.,Mali_Islemler
+Veri Topla butonu ne işe yarar?,Amortisman gider virman ekranındayım,Gerekli parametre tanımları yapmak için kullanılır.,Genel
+Parametre tanımlarından sonra ne görüntülenir?,Parametreler tanımlandı,"Tanımlanan parametrelere göre, enflasyon düzeltmesine tabi tutulmuş sabit kıymet kartlarının amortisman farkları görüntülenir.",Mali_Islemler
+Amortisman farklarını muhasebe defterine kaydetmek için ne yapılır?,Amortisman farkları görüntülendi,Deftere Naklet butonuna tıklanarak bu farklar muhasebe defterine kaydedilir.,Mali_Islemler
+Enflasyon düzeltme katsayısı neyi ifade eder?,,"Belirtilen oran, enflasyon düzeltme katsayısını ifade eder.",Genel
+Amortisman gideri virmanı ne zaman çalıştırılmalıdır?,,"Amortisman gideri virmanının her ay, amortisman işlemi tamamlandıktan sonra bu şekilde çalıştırılması gerekmektedir.",Mali_Islemler
+Enflasyon düzeltme katsayısı ne kadar süre sabit kalır?,,"Bu oran, bir sonraki enflasyon düzeltmesi dönemine kadar sabit kalır.",Mali_Islemler
+Amortisman gideri virman sürecini adım adım anlat,,Enflasyon Muhasebesi modülünde Ortak menüsünden Sabit Kıymet Enflasyon Amortisman Gider Virman açılır. Veri Topla butonu ile parametre tanımları yapılır. Amortisman farkları görüntülenir. Deftere Naklet butonuna tıklanarak muhasebe defterine kaydedilir.,Mali_Islemler
+Sabit kıymet nedir?,,"Sabit kıymet, faydası birden çok yıl süren duran varlıkları oluşturur.",Tanimlar
+Sabit kıymet TFRS raporuna nasıl erişilir?,İşlem adımlarını öğrenmek istiyorum,Enflasyon Muhasebesi modülünde bulunan Sorgulamalar menüsüne gidilir ve buradan Sabit Kıymet TFRS Raporu seçeneği açılır.,Mali_Islemler
+Sabit kıymet TFRS raporu ekranında hangi buton kullanılır?,,Veri Topla butonu kullanılarak gerekli parametre tanımları yapılır.,Genel
+TFRS raporunda hangi değerler görüntülenir?,Parametreler tanımlandı,"Tanımlanan parametreler doğrultusunda sabit kıymetlerin alım değerleri ve amortisman değerleri, sabit kıymetlere uygulanan tüm enflasyon düzeltmeleri hariç tutularak görüntülenebilir.",Mali_Islemler
+Dönem Amortisman Değeri ne anlama gelir?,TFRS raporunu inceliyorum,"Sabit kıymetin rapor başlangıç ve bitiş tarihleri arasında hesaplanan, enflasyon düzeltmesi hariç amortisman tutarını belirtir.",Mali_Islemler
+Geçmiş Dönem Toplamı ne demektir?,TFRS raporunu inceliyorum,"Sabit kıymetin rapor başlangıç tarihinden önceki dönemlerdeki, yine enflasyon düzeltmesi hariç toplam amortisman değerini ifade eder.",Mali_Islemler
+Personel masrafları bütçe alımı için hangi modüle girilir?,Bütçe işlemi yapacağım,Satınalma Yönetimi modülünde yer alan Bütçe sekmesine gidilir.,Mali_Islemler
+Bütçe Onay Belgeleri bölümü nerede bulunur?,Satınalma Yönetimi modülündeyim,Bütçe sekmesi altında Bütçe Onay Belgeleri bölümü açılır.,Mali_Islemler
+Yeni bütçe kaydı nasıl oluşturulur?,Bütçe Onay Belgeleri ekranındayım,Yeni Bütçe Kayıt Girişi butonuna tıklanarak yeni bir bütçe oluşturulur.,Mali_Islemler
+Bütçe Modeli alanına ne girilmelidir?,Personel masrafları bütçesi oluşturuyorum,112 girilir.,Mali_Islemler
+Bütçe Kodu alanına ne yazılır?,Bütçe işlemi yapacağım,Tahsisat yazılır.,Mali_Islemler
+Alım Tipi alanına hangi değer girilir?,,Bölüm Ödeneği Aktarımı girilir.,Genel
+Alım Yöntemi alanına ne yazılmalıdır?,,22/D bilgisi girilir.,Genel
+Rapor sekmesinde hangi alanlar doldurulur?,Genel bölüm tamamlandı,İşin Niteliği ve Not alanları doldurulur.,Genel
+Hesap Yapısı alanına ne seçilir?,Satırlar kısmını dolduruyorum,800-Bütçe Hesapları seçilir.,Mali_Islemler
+Boyut Değerleri alanına hangi kod girilir?,,800 02 11 Personel Masrafları Bütçesi seçilir.,Mali_Islemler
+Personel masrafları bütçesinin boyut değeri kodu nedir?,Bütçe işlemi yapacağım,800 02 11.,Mali_Islemler
+Bütçe bilgileri tamamlandıktan sonra ne yapılır?,Tüm alanlar dolduruldu,Bütçe onaya gönderilir.,Mali_Islemler
+İş akışı tamamlanan bütçeler nerede kullanılır?,Bütçe onaylandı,"İş akışı tamamlanan bütçeler, sistemde masraflar bölümünde kullanılabilir hale gelir.",Mali_Islemler
+Personel masrafları bütçe alımı sürecini baştan sona anlat,Bütçe işlemi yapacağım,"Satınalma Yönetimi modülünde Bütçe sekmesinden Bütçe Onay Belgeleri açılır. Yeni Bütçe Kayıt Girişi butonuna tıklanır. Bütçe Modeli 112, Bütçe Kodu Tahsisat, Alım Tipi Bölüm Ödeneği Aktarımı, Alım Yöntemi 22/D girilir. İşin Niteliği ve Not doldurulur. Hesap Yapısı 800-Bütçe Hesapları, Boyut Değerleri 800 02 11 Personel Masrafları Bütçesi seçilir ve Tutar girilir. Bütçe onaya gönderilir.",Mali_Islemler
+Araç tahsis işlemi için hangi modüle girilir?,Araç tahsis işlemi yapıyorum,İnsan Kaynakları modülüne girilir.,Arac_Yonetimi
+Ödünç Verilen Ekipmanlar bölümüne nasıl ulaşılır?,İnsan Kaynakları modülündeyim,Ortak menüsü üzerinden Ödünç Verilen Ekipmanlar bölümüne gidilir.,Genel
+Ödünç Verilen Araçlar sekmesinde ne yapılır?,Ödünç Verilen Ekipmanlar bölümündeyim,Ödünç Verilen Araçlar sekmesine gidilir ve Yeni butonuna basılarak ilgili alanlar doldurulur.,Arac_Yonetimi
+Projeye Bağla / Aktar butonu hangi modülde bulunur?,Proje üzerinde çalışıyorum,Proje Yönetimi ve Muhasebe modülünde bulunur.,Mali_Islemler
+İhale Hazırlık sekmesine nasıl ulaşılır?,Proje Yönetimi ve Muhasebe modülündeyim,İhale -- İhale Hazırlık sekmesi açılır.,Genel
+Projeye Bağla / Aktar butonunu aktif hale getirmek için hangi tabloya gidilir?,Proje üzerinde çalışıyorum,SalesQuotationTable tablosuna gidilir.,Proje_Yonetimi
+Teklif numarası nereden kopyalanır?,İhale Hazırlık ekranındayım,"Sağ tarafta bulunan Teklif bölümünden Teklifler sekmesine tıklanır, Header View sekmesi seçilir ve teklif numarası kopyalanır.",Genel
+SalesQuotationTable tablosunda hangi alan değiştirilir?,Teklif numarası kopyalandı,QuotationStatus alanı Onaylı olarak değiştirilir.,Genel
+QuotationStatus değiştirildikten sonra nasıl kaydedilir?,İşlem adımlarını öğrenmek istiyorum,Ctrl + S tuşlarıyla değişiklik kaydedilerek tablodan çıkılır.,Genel
+Projeye Bağla / Aktar butonu ne zaman aktif olur?,QuotationStatus Onaylı olarak değiştirildi,"Bu işlemlerin tamamlanmasının ardından, Projeye Bağla / Aktar butonu aktif hale gelecektir.",Proje_Yonetimi
+Projeye Bağla / Aktar butonunu aktif etme sürecini anlat,Proje üzerinde çalışıyorum,Proje Yönetimi ve Muhasebe modülünden İhale -- İhale Hazırlık sekmesi açılır. İlgili Proje İhale Hazırlık numarasına gidilir. Teklif bölümünden Teklifler sekmesine tıklanır ve Header View'dan teklif numarası kopyalanır. SalesQuotationTable tablosunda QuotationStatus alanı Onaylı olarak değiştirilir ve Ctrl + S ile kaydedilir.,Mali_Islemler
+ISTON canlı sunucusunun IP adresi nedir?,,10.106.134.63.,Tanimlar
+Test sunucusunun IP adresi nedir?,,10.106.134.79.,Tanimlar
+Load Balancer IP adresi nedir?,,10.106.134.62.,Tanimlar
+AOS1 sunucusu hangi IP adresine sahiptir?,,10.106.134.63.,Genel
+AOS2 sunucusunun IP adresi nedir?,,10.106.134.64.,Tanimlar
+AOS3 sunucusu hangi IP'de çalışır?,,10.106.134.65.,Genel
+Canlı sunucu hangi isimlerle geçer?,,AOS1 veya live olarak geçer.,Genel
+Terminal sunuculara nasıl bağlanılır?,İşlem adımlarını öğrenmek istiyorum,Uzak Masaüstü (Remote Desktop) uygulamasında IP veya sunucu adı kısmına Terminalavrupa ya da Terminalasya yazılarak kullanıcı bilgileriyle sisteme giriş yapılabilir.,Sistem_Ayarlari
+Terminalavrupa ne için kullanılır?,,Terminal sunucularına uzak masaüstü bağlantısı için kullanılır.,Genel
+Terminalasya ne için kullanılır?,,Terminal sunucularına uzak masaüstü bağlantısı için kullanılır.,Genel
+Park Bahçeler ihaleleri için proje grubu ne olmalıdır?,Proje üzerinde çalışıyorum,181-05 olmalıdır.,Proje_Yonetimi
+Park Bahçeler Müdürlüğü'ne ait ihaleli projelerde proje grubu neden önemlidir?,Proje üzerinde çalışıyorum,Proje grubunun farklı seçilmesi hâlinde irsaliye ve faturalama süreçlerinde mali işler tarafında problemler yaşanacaktır.,Stok_Yonetimi
+Proje kopyalama işlemi için hangi menü yolundan gidilir?,Proje üzerinde çalışıyorum,Proje Yönetimi ve Muhasebe → Ortak → Projeler → Tüm Projeler kısmına gidilir.,Mali_Islemler
+Proje Kopyala alanına nasıl geçilir?,Kopyalanacak proje seçildi,Proje sekmesinden Proje Kopyala alanına geçilir.,Proje_Yonetimi
+Proje parametreleri kısmında ne seçilir?,Proje Kopyala ekranındayım,Şablon olarak kopyalanacak proje ve ana proje bilgileri seçilir.,Proje_Yonetimi
+Şablon adını kullan seçeneği ne zaman tercih edilir?,,Projenin adının aynı şekilde kopyalanması isteniyorsa tercih edilir.,Proje_Yonetimi
+Proje adı sonradan değiştirilebilir mi?,Proje üzerinde çalışıyorum,"Evet, proje oluşturulduktan sonra da proje adının değiştirilebileceği unutulmamalıdır.",Proje_Yonetimi
+Genel Bilgileri Kopyala sekmesinde hangi alanlar doldurulur?,,"Planlanan, proje grubu, fiili ve planlanan bitiş tarihi gibi alanlar doldurulur.",Proje_Yonetimi
+Adresi Kopyala kısmında ne yapılır?,Genel Bilgileri Kopyala tamamlandı,Kopyalanacak teslimat adresi seçilerek ilerlenir.,Genel
+İlişkileri Kopyala sekmesinde hangi seçenek işaretlenir?,,Tümünü Seç seçeneği işaretlenir.,Genel
+Projeyi Düzenle kısmında sistem ne oluşturur?,Proje üzerinde çalışıyorum,Sistemin artık yeni bir proje numarası ve alt projeleri otomatik olarak oluşturduğu görülür.,Proje_Yonetimi
+Proje kopyalama işlemi ne kadar sürer?,Proje üzerinde çalışıyorum,"Yaklaşık 1,5--2 saat sürer.",Proje_Yonetimi
+Proje kopyalama sırasında ne yapılmamalıdır?,Proje kopyalama işlemi başlatıldı,Bu işlem süresince Axapta üzerinde başka bir işlem yapılmamalıdır.,Proje_Yonetimi
+Proje kopyalama işleminin nerede yapılması önerilir?,Proje üzerinde çalışıyorum,Bu işlemin terminal sunucular üzerinden yapılması daha sağlıklı olacaktır.,Proje_Yonetimi
+Proje kopyalama sürecini adım adım anlat,Proje üzerinde çalışıyorum,"Proje Yönetimi ve Muhasebe → Ortak → Projeler → Tüm Projeler'e gidilir. Kopyalanacak proje seçilir ve Proje Kopyala'ya geçilir. İleri butonuna tıklanır. Şablon ve ana proje seçilir, proje adı belirlenir. Genel Bilgileri Kopyala'da tarih ve grup bilgileri girilir. Adresi Kopyala'da teslimat adresi seçilir. Sıralamayı ve Boyutu Kopyala'dan İleri denir. İlişkileri Kopyala'da Tümünü Seç işaretlenir. Projeyi Düzenle'de İleri, Tamamlandı'da Son seçilir.",Mali_Islemler
+İMV nedir?,,İhaleye Mal Verme siparişidir.,Tanimlar
+İhaleye Mal Verme Siparişlerine nasıl ulaşılır?,Kopyalanacak alt proje seçildi,Üst menüde yer alan İşlevler sekmesinden İhaleye Mal Verme Siparişleri seçeneğine tıklanır.,Genel
+Satış Siparişi Oluştur seçeneğine nasıl gidilir?,Borçlu projede İMV'ler görüntülendi,İlgili projeye ait herhangi bir İMV seçilerek İşlevler → Satış Siparişi Oluştur (Seçimli) seçeneğine tıklanır.,Proje_Yonetimi
+Proje Kodunu Giriniz uyarısı ne zaman çıkar?,Satış Siparişi Oluştur seçildi,Ekranda Proje Kodunu Giriniz uyarısı belirecektir.,Proje_Yonetimi
+Proje kodu uyarısında ne girilmelidir?,Proje üzerinde çalışıyorum,Yeni açılan İSKİ projesine karşılık gelen proje kodu girilir.,Proje_Yonetimi
+Başlangıç ve bitiş tarihleri nasıl belirlenir?,Proje kodu girildi,"Başlangıç tarihi olarak borçlu projeden malzeme verilmeye başlanan tarih, bitiş tarihi olarak ise son malzeme verilen tarih yazılır.",Proje_Yonetimi
+Getir (Hakediş Olmayan) butonu ne işe yarar?,Tarihler girildi,Sistem bu iki tarih arasındaki irsaliyeleri otomatik olarak listeleyecektir.,Stok_Yonetimi
+İrsaliyeler listesinde Tümünü Seç butonuna bastıktan sonra ne olur?,,"OK tuşuna tıklanarak, irsaliyelerin ve ilgili alt projelerde bulunan teslimat bakiyesi olan tüm sipariş satırlarının yeni projeye kopyalanması sağlanır.",Stok_Yonetimi
+Teslimat bakiyesi aktarma sürecini anlat,,İSKİ borçlu projesine gidilir. Kopyalanacak alt proje seçilir. İşlevler → İhaleye Mal Verme Siparişlerine tıklanır. İlgili İMV seçilir ve İşlevler → Satış Siparişi Oluştur (Seçimli) seçilir. Yeni proje kodu girilir. Başlangıç ve bitiş tarihleri yazılır. Getir (Hakediş Olmayan) butonuna basılır. Tümünü Seç ile OK'a tıklanır.,Proje_Yonetimi
+Job nedir?,,Job tek seferlik çalıştırılan belli bir iş amacıyla oluşturulmuş kod kümesidir.,Sistem_Ayarlari
+Deneme süresi geliştirme jobunda hangi sınıf kullanılır?,AOT ortamına girdim,AXPPerfEvaluationSendMail sınıfı kullanılır.,Sistem_Ayarlari
+AXPPerfEvaluationSendMail sınıfı nerede bulunur?,,Class sekmesinden bulunur.,Genel
+Kod ekranı nasıl açılır?,AXPPerfEvaluationSendMail sınıfı bulundu,İlgili sınıfın üzerinde sağ tıklanarak View Code seçeneği ile kod ekranı açılır.,Genel
+findWorker alanı ne işe yarar?,Kod ekranı açıldı,Çalışanların iş başı yaptığı tarihten itibaren geçen gün sayısına göre e-posta gönderim zamanlaması ayarlanabilir.,Genel
+155 değeri ne anlama gelir?,findWorker alanındayım,İş başı tarihinden itibaren kaç gün sonra e-posta gönderileceğini belirtir.,Genel
+Deneme süresi gün sayısını değiştirmek için hangi satır düzenlenir?,,dateAfter155Days = employmentStartDate + 155 satırı düzenlenir.,Genel
+SendMail alanında neler yapılabilir?,,Mail üzerinde gönderilecek olan Excel dosyalarının yerlerinin değiştirilmesi veya Mail başlığının değiştirilme işlemleri yapılabilir.,Genel
+Deneme süresi geliştirme jobu sürecini anlat,,Ctrl + D ile AOT'ye girilir. Class sekmesinden AXPPerfEvaluationSendMail sınıfı bulunur. Sağ tık ile View Code açılır. findWorker alanına tıklanır. dateAfter155Days satırındaki 155 değeri değiştirilerek yeni deneme süresi ayarlanır. SendMail alanından dosya yerleri veya mail başlığı değiştirilebilir.,Sistem_Ayarlari
+Araç Tahsis Yönetimi portalı hangi adreste bulunur?,Araç tahsis işlemi yapıyorum,https://portal.iston.istanbul adresinde bulunur.,Arac_Yonetimi
+Araç tahsisi için yeni talep nasıl oluşturulur?,Portal'de Araç Tahsis Yönetimi alanındayım,Yeni Talep alanına tıklanır ve ilgili alanlar doldurulur.,Arac_Yonetimi
+Talep onaya nasıl gönderilir?,Talep alanları dolduruldu,Kaydet ve onaya gönder butonu ile müdür onayına gönderilir.,Genel
+Personelin talebi kimin onayına düşer?,,"Personelin açtığı talep, kendi birim müdürünün onayına düşer.",Genel
+Müdürler hangi talepleri onaylayabilir?,,"Müdürler kendi biriminin personeli olmayan bir kişinin taleplerini onaylayamaz, sadece kendi biriminin taleplerine onay verebilir.",Genel
+Müdürler onaylarına düşen talepleri nereden görüntüler?,,Kendi portal ana ekranlarındaki Onayımdaki Araç Talep Formları alanından ya da sol ekrandaki Onayımdaki Talepler alanlarına tıklayarak görüntüleyebilir.,Arac_Yonetimi
+Talep bildirimi nasıl iletilir?,İşlem adımlarını öğrenmek istiyorum,Talep bildirimi mail olarak da iletilir.,Genel
+Talep onaylama ekranına nasıl gidilir?,Onayımdaki Talepler alanındayım,Talep Kayıtları listesinde sağ tarafta bulunan mavi kutucuğa tıklayarak talep onaylama ekranına yönlendirilir.,Genel
+Müdürler talep onaylama ekranında neler yapabilir?,,"Talebi onaylayabilir, reddedebilir veya belirtmek istediği bir not varsa ilgili alana yazabilir.",Genel
+Müdür onayından geçen talepler kime düşer?,,Müdürler tarafından onaylanan talepler Araç Tahsis birimindeki yetkili kişilere düşer ve mail bildirimi ile haberdar edilir.,Sistem_Ayarlari
+Araç tahsis talepleri nereden görüntülenir?,Araç tahsis yetkilisiyim,Mevcut Araç Talepleri alanından araç tahsis taleplerini görüntüleyebilir.,Arac_Yonetimi
+Araç atama ekranına nasıl gidilir?,Mevcut Araç Talepleri alanındayım,Kırmızı renkli butona basarak araç atama ekranına yönlendirilir.,Arac_Yonetimi
+Kırmızı ve yeşil butonlar ne anlama gelir?,,"Araç tahsis işlemi yapılan talepler yeşil renkli butonla görüntülenirken, işlem yapılmamış talepler kırmızı renkli butonla gösterilir.",Arac_Yonetimi
+Araç tahsis görevlileri neler yapabilir?,Araç atama ekranındayım,"Araç tahsis edebilir, eğer bir sebeple araç tahsis edilemiyorsa işlemi reddedebilir ve bunun nedenini belirten bir not yazabilir.",Arac_Yonetimi
+Talep durumları nereden kontrol edilir?,,Onay durumu ve Araç tahsis durumu alanlarından taleplerin durumları kontrol edilebilir.,Arac_Yonetimi
+Araç tahsis edildikten sonra durum nasıl görünür?,Araç tahsis işlemi yapıyorum,Araç tahsis durumu Tahsis edildi olarak görünür.,Arac_Yonetimi
+Personeller araç tahsis alanında ne yapabilir?,Personelim ve araç tahsis alanını görüntülüyorum,"Personeller sadece kendi araç taleplerini görebilir, başka personellerin taleplerini göremez ve talepler üzerinde işlem yapamaz.",Arac_Yonetimi
+Araç iade işlemi nereden yapılır?,Araç tahsis işlemi yapıyorum,Portaldaki Araç İade alanından yapılır.,Arac_Yonetimi
+Personel araç iadesini nasıl gerçekleştirir?,Araç İade alanındayım,Talep Kayıtları listesinden sağ tarafta yer alan yeşil butona tıklayarak üzerindeki aracın iadesini gerçekleştirir.,Arac_Yonetimi
+Araç iadesi için hangi bilgiler girilmelidir?,Araç tahsis işlemi yapıyorum,Aracın çıkış ve dönüş kilometresi girilmelidir.,Arac_Yonetimi
+Kilometre bilgisi girilmezse ne olur?,,Kilometre bilgisi girilmeden araç iade edilemez.,Arac_Yonetimi
+Araç iade işlemi kime iletilir?,Araç tahsis işlemi yapıyorum,"Araç iade işlemi, araç tahsis personellerine mail olarak iletilir.",Arac_Yonetimi
+Araç iadesi reddedilirse ne olur?,Araç tahsis işlemi yapıyorum,Araç tahsis durumu Aracın iadesi reddedildi olarak gözükür ve tekrardan Araç İade sekmesinde görünür.,Arac_Yonetimi
+Araç iade onayı nereden yapılır?,Araç tahsis işlemi yapıyorum,Portalde Araç İade Onay alanından yapılır.,Arac_Yonetimi
+Araç İade Onay alanını kimler görebilir?,Araç tahsis işlemi yapıyorum,Bu alan araç tahsis yetkililerine açık bir alandır.,Sistem_Ayarlari
+Araç iade onayı nasıl verilir?,Araç İade Onay alanındayım,Talep Kayıtları listesinden sağ tarafta yer alan turuncu butona tıklayarak aracın iadesini onaylayabilir veya reddedebilir.,Arac_Yonetimi
+Araç iadesi onaylanmadan personel ne yapamaz?,Araç tahsis işlemi yapıyorum,Araç iadesi onaylanana kadar personel yeni bir araç talebinde bulunamaz.,Arac_Yonetimi
+Araç iade onayı veya reddi için personele nasıl bilgi verilir?,Araç tahsis işlemi yapıyorum,Personele bilgilendirme maili iletilir.,Arac_Yonetimi
+Araç Takip Raporu Alanı kimler için açıktır?,Araç tahsis işlemi yapıyorum,Araç tahsis personellerinin görüntüleyebildiği bir alandır.,Arac_Yonetimi
+Araç Takip Raporu'nda hangi bilgiler görüntülenir?,Araç tahsis işlemi yapıyorum,"Şirketteki toplam araç sayısı, kullanımda olan ve kullanılabilir durumda olan araç sayısı, aracın bulunduğu tesis gibi verilerin görüntülenebildiği bir raporlama ekranıdır.",Arac_Yonetimi
+Araç tahsis yönetimi sürecini personel açısından anlat,Araç tahsis işlemi yapıyorum,Portal'e gidilir. Araç Tahsis Yönetimi alanında Yeni Talep'e tıklanır. İlgili alanlar doldurulur. Kaydet ve onaya gönder ile müdür onayına gönderilir. Onay sonrası araç tahsis edilir ve bilgilendirme maili gelir. Araç İade alanından yeşil butona tıklanır. Çıkış ve dönüş kilometresi girilir. İade et butonuna basılır.,Arac_Yonetimi
+Araç tahsis yönetimi sürecini müdür açısından anlat,Araç tahsis işlemi yapıyorum,"Portal ana ekranında Onayımdaki Araç Talep Formları veya sol ekranda Onayımdaki Talepler alanına tıklanır. Talep Kayıtları'nda mavi kutucuğa tıklanır. Talep onaylanır veya reddedilir, gerekirse not yazılır.",Arac_Yonetimi
+Araç tahsis yönetimi sürecini araç tahsis yetkilisi açısından anlat,Araç tahsis işlemi yapıyorum,"Müdür onayından geçen talepler mail ile bildirilir. Mevcut Araç Talepleri'nden kırmızı butona tıklanır. Araç atama yapılır veya reddedilir, gerekirse not yazılır. Araç İade Onay alanından turuncu butona tıklanır. İade onaylanır veya reddedilir. Araç Takip Raporu'ndan araç durumları izlenir.",Sistem_Ayarlari
+FullyMatched kolonu ne anlama gelir?,,İrsaliyenin fatura ile tam olarak eşleştiğini gösteren işaret koludur.,Genel
+PackingSlipSourceDocumentLine ne için kullanılır?,,İrsaliye kaynak doküman satırı bilgisini içerir ve eşleştirme işlemi için arama yapmak üzere kullanılır.,Genel
+Enflasyon düzeltmesine tabi tutulan sabit kıymetler ne demektir?,,Mali raporlamada enflasyonun etkilerini yansıtmak için değerleri düzeltilen sabit kıymetlerdir.,Mali_Islemler
+Deftere Naklet butonu ne işe yarar?,Amortisman veya mali işlem ekranındayım,Hesaplanan tutarları muhasebe defterine kaydetmek için kullanılır.,Mali_Islemler
+Bütçe Onay Belgeleri ne için kullanılır?,Bütçe işlemi yapacağım,Şirket bütçe tahsisatlarını sisteme girmek ve onay sürecine göndermek için kullanılır.,Mali_Islemler
+22/D alım yöntemi ne anlama gelir?,Personel masrafları bütçesi oluşturuyorum,Bütçe alımında kullanılan özel bir yöntem kodudur.,Mali_Islemler
+800-Bütçe Hesapları ne demektir?,Bütçe işlemi yapacağım,Bütçe muhasebe işlemlerinde kullanılan hesap yapısıdır.,Mali_Islemler
+İş akışı nedir?,Bütçe onaya gönderdim,Sistemde belirli süreçlerin otomatik olarak ilgili kişilerin onayına gitmesi ve takip edilmesi sistemidir.,Tanimlar
+Ödünç Verilen Ekipmanlar bölümü ne için kullanılır?,,"Personellere tahsis edilen araç, laptop, telefon gibi ekipmanların kaydının tutulduğu bölümdür.",Arac_Yonetimi
+Header View sekmesi ne anlama gelir?,,Kayıt veya belgenin başlık bilgilerini görüntüleme modudur.,Genel
+QuotationStatus alanı ne anlama gelir?,,"Teklifin durumunu (taslak, onaylı, reddedildi vb.) gösteren alandır.",Genel
+Ctrl + S kısayolu ne işe yarar?,Tabloda değişiklik yaptım,Yapılan değişiklikleri kaydetmek için kullanılır.,Genel
+Load Balancer ne işe yarar?,,Sunucular arası yük dengeleme işlemi yaparak sistem performansını optimize eder.,Genel
+Remote Desktop nedir?,,"Uzak Masaüstü bağlantısı, başka bir bilgisayara uzaktan erişim sağlayan Windows uygulamasıdır.",Tanimlar
+Proje grubu nedir?,Proje üzerinde çalışıyorum,Benzer özelliklere sahip projeleri kategorize etmek için kullanılan gruplandırma kodudur.,Proje_Yonetimi
+İrsaliye ve faturalama süreçlerinde proje grubu neden önemlidir?,Proje üzerinde çalışıyorum,Mali işler tarafında doğru muhasebe kaydı yapılması ve raporlamaların tutarlı olması için kritiktir.,Mali_Islemler
+Teslimat adresi kopyalama neden önemlidir?,Proje kopyalıyorum,Yeni projede aynı teslimat noktalarının otomatik olarak oluşturulmasını sağlar.,Proje_Yonetimi
+Tümünü Seç seçeneği ne zaman kullanılır?,İlişkileri Kopyala ekranındayım,"Proje ile ilişkili tüm verilerin (görevler, kaynaklar, dökümanlar) kopyalanması istendiğinde kullanılır.",Proje_Yonetimi
+Proje kopyalama sırasında terminal sunucu kullanımı neden önerilir?,Proje üzerinde çalışıyorum,"Daha stabil bağlantı ve kesintisiz işlem süreci sağlar, işlem arka planda çalışabilir.",Proje_Yonetimi
+İSKİ borçlu projesi ne demektir?,Proje üzerinde çalışıyorum,İSKİ firmasına mal/hizmet verilen ve alacak kaydedilen projedir.,Proje_Yonetimi
+Hakediş nedir?,,Tamamlanan iş miktarı karşılığında istenen ödeme belgesidir.,Tanimlar
+Getir (Hakediş Olmayan) butonu neden kullanılır?,,Henüz hakediş belgesi hazırlanmamış irsaliyeleri listelemek için kullanılır.,Stok_Yonetimi
+Teslimat bakiyesi ne demektir?,,Sipariş edilip henüz teslim edilmemiş olan ürün miktarıdır.,Tanimlar
+findWorker metodunun amacı nedir?,,Deneme süresini doldurmak üzere olan çalışanları bulmak ve bildirim göndermektir.,Tanimlar
+dateAfter155Days değişkeni neyi temsil eder?,,Çalışanın işe başlama tarihinden 155 gün sonraki tarihi hesaplayan değişkendir.,Genel
+SendMail metodu ne işe yarar?,Job kodunda,E-posta gönderim işlemlerini gerçekleştiren metoddur.,Genel
+Kaydet ve onaya gönder butonu ne yapar?,Araç tahsis talebi oluşturdum,Formu kaydeder ve belirlenen iş akışına göre ilgili yöneticinin onayına gönderir.,Genel
+Mavi kutucuk araç tahsiste ne anlama gelir?,Onayımdaki Talepler ekranındayım,Talep detaylarını görüntüleme ve işlem yapma butonudur.,Arac_Yonetimi
+Kırmızı buton araç tahsiste ne anlama gelir?,Araç tahsis işlemi yapıyorum,"Henüz araç tahsis edilmemiş, işlem yapılmayı bekleyen talebi gösterir.",Arac_Yonetimi
+Yeşil buton araç tahsiste ne anlama gelir?,Araç tahsis işlemi yapıyorum,Araç tahsis işlemi tamamlanmış talebi gösterir.,Arac_Yonetimi
+Turuncu buton araç tahsiste ne için kullanılır?,Araç İade Onay ekranındayım,Araç iade işlemini onaylama veya reddetme ekranına gitmek için kullanılır.,Arac_Yonetimi
+Çıkış kilometresi neden önemlidir?,,Aracın kaç kilometre ile teslim alındığını kaydetmek ve kullanım takibi yapmak için gereklidir.,Arac_Yonetimi
+Dönüş kilometresi neden girilmelidir?,,Aracın ne kadar kullanıldığını hesaplamak ve araç bakım planlaması yapmak için gereklidir.,Arac_Yonetimi
+Bilgilendirme maili ne zaman gönderilir?,,"Talep durumu değiştiğinde (onay, red, tahsis, iade vb.) ilgili kişilere otomatik olarak gönderilir.",Arac_Yonetimi
+Araç tahsis durumları nelerdir?,Araç tahsis işlemi yapıyorum,"Beklemede, Tahsis edildi, İade edildi, İadesi reddedildi gibi durumlar vardır.",Arac_Yonetimi
+Onay durumu ve Araç tahsis durumu arasındaki fark nedir?,Araç tahsis işlemi yapıyorum,"Onay durumu yönetici onay sürecini, Araç tahsis durumu ise fiziksel araç tahsis ve iade işlemlerini gösterir.",Arac_Yonetimi
+Araç Takip Raporu'nda neden tesis bilgisi önemlidir?,Araç tahsis işlemi yapıyorum,Hangi tesiste hangi araçların bulunduğunu görmek ve lojistik planlama yapmak için önemlidir.,Arac_Yonetimi
+Kullanımda olan araç ne demektir?,Araç Takip Raporu'nu inceliyorum,O anda personele tahsis edilmiş ve kullanılmakta olan araçtır.,Arac_Yonetimi
+Kullanılabilir durumda olan araç ne demektir?,Araç tahsis işlemi yapıyorum,"Tahsis edilebilir, boşta bekleyen ve kullanıma hazır durumdaki araçtır.",Arac_Yonetimi
+AOT ortamı ne için kullanılır?,,"Axapta sisteminde kod, tablo ve nesne geliştirme yapmak için kullanılan geliştirici ortamıdır.",Sistem_Ayarlari
+Data Dictionary ne içerir?,AOT ortamındayım,"Sistemdeki tüm veri yapılarını, tabloları, alanları ve ilişkileri tanımlayan bölümdür.",Genel
+View Code seçeneği ne zaman kullanılır?,,"Bir nesnenin (class, tablo, form vb.) kaynak kodunu görüntülemek ve düzenlemek için kullanılır.",Genel
+Veri Topla butonu hangi ekranlarda kullanılır?,,Raporlama ve dönemsel hesaplama ekranlarında parametre tanımlayıp veri çekmek için kullanılır.,Mali_Islemler
+Parametre tanımları neden önemlidir?,Rapor ekranındayım,"Hangi dönem, hangi hesaplar, hangi kriterler için rapor veya işlem yapılacağını belirlemek için kritiktir.",Mali_Islemler
+TFRS ne anlama gelir?,,Türkiye Finansal Raporlama Standartları.,Genel
+Enflasyon düzeltmesi neden yapılır?,,Mali tabloların enflasyondan etkilenmemesi ve gerçek değerleri yansıtması için yapılır.,Mali_Islemler
+İş akışı tamamlanması ne demektir?,,Belgenin tüm onay aşamalarından geçerek son duruma ulaşması demektir.,Tanimlar
+Gelen faturalarda satıcı filtreleme işlemi nasıl yapılır?,Fatura işlemi yapıyorum,E-Fatura Entegrasyonu modülünden Ortak'ta yer alan Gelen Faturalar listesinde Satıcı Hesabı kısmından ister Satıcı Adı ister Satıcı Kodu ile filtreleme yapılarak istenilen bilgilere ulaşılabilir.,Entegrasyonlar
+E-Fatura Entegrasyonu modülünde gelen faturalar nerede bulunur?,Fatura işlemi yapıyorum,Ortak'ta yer alan Gelen Faturalar listesinde bulunur.,Entegrasyonlar
+Satıcı filtrelemesi için hangi iki yöntem kullanılabilir?,Gelen Faturalar listesindeyim,Satıcı Adı veya Satıcı Kodu ile filtreleme yapılabilir.,Genel
+Satıcı Hesabı kısmı ne için kullanılır?,,Gelen faturalarda satıcıya göre filtreleme yapmak için kullanılır.,Genel
+470'li 2. Kalite Madde kodlarına stok girişi için hangi modüle gidilir?,Stok işlemi yapacağım,Stok ve Depo Yönetimi modülüne gidilir.,Stok_Yonetimi
+Hurda Statüsünden çıkış için hangi alan açılır?,Stok ve Depo Yönetimi modülündeyim,Günlükler sekmesi altında yer alan Madde Hareketleri bölümünden Stok Transferi (Reçete) alanı açılır.,Stok_Yonetimi
+Yeni satırda adı alanına ne seçilmelidir?,Stok Transferi ekranında yeni satır oluşturdum,Adı alanının recete olarak seçilmesi gerekir.,Genel
+470'li 2. Kalite madde kodu girişinde ilk satıra ne yazılır?,,Hangi 470'li 2. Kalite madde koduna giriş yapılacak ise ilk satıra o madde kodu yazılır ve miktar kesinlikle + olmak zorundadır.,Genel
+2. Kalite Stok girişlerinde ambar numarası ne olmalıdır?,Stok işlemi yapacağım,Ambarın 14 olmasına dikkat edilmesi gerekmektedir.,Stok_Yonetimi
+Hurda çıkışında miktar nasıl hesaplanır?,200'lük Ent. Contalı Beton Boru'dan 20 Adet Hurda çıkışı yapacağım,Birim dönüşümünde ki kg ile çıkılacak adetin çarpımı yapılır. Örneğin: 200'lük borunun ağırlığı 107kg x 20 = 2.140 kg yazılır.,Genel
+İkinci satıra Hurda Stok çıkışı nasıl girilir?,Stok işlemi yapacağım,Hangi madde kodundan Hurda Stok çıkışı yapılacak ise çıkılacak miktar – olacak şekilde Tesis Ambar ve Kalite statüsü (Hurda) belirtilerek Satır giriş işlemi yapılmalıdır.,Stok_Yonetimi
+Ürün reçetesi satırı ne zaman tikli olmalıdır?,Stok çıkışı yapıyorum,Hangi kalemden çıkış yapılacak ise – olarak belirtilmeli ve ürün reçetesi satırı kısmı tikli olmalıdır.,Genel
+Stok girişinde dikkat edilmesi gereken hususlar nelerdir?,Stok işlemi yapacağım,"Giriş yapılacak madde kaleminin + olarak yazılması ve doğru tesis, doğru ambar ve doğru Kalite statüsü olarak seçilmesi önemlidir.",Stok_Yonetimi
+470'li 2. Kalite madde kodlarına stok giriş sürecini anlat,Stok işlemi yapacağım,"Stok ve Depo Yönetimi modülünde Günlükler sekmesinden Madde Hareketleri'ne gidilir. Stok Transferi (Reçete) açılır. New butonuna basılır. Adı alanı recete seçilir. Satırlar'a girilir. İlk satıra 470'li madde kodu + miktar ile girilir, ambar 14 seçilir. İkinci satıra Hurda çıkışı yapılacak madde kodu – miktar ile girilir, Hurda statüsü seçilir. Ürün reçetesi satırı tikli olmalıdır.",Stok_Yonetimi
+Yeni madde kodu tanımlandığında stok devri için ne yapılır?,Stok işlemi yapacağım,"Stok ve Depo Yönetimi modülünde, Günlükler sekmesi altında yer alan Madde Hareketleri bölümüne gidilerek Stok Transferi (Reçete) alanı açılır.",Stok_Yonetimi
+Stok transferinde New butonuna bastıktan sonra ne yapılır?,Stok Transferi ekranında New'e bastım,"Oluşturulan satırda, adı alanının recete olarak seçilmesi gerekir.",Stok_Yonetimi
+Açıklama kısmı ne için kullanılır?,Yeni kayıt oluşturdum,"Yapılan işlemle ilgili açıklama girilmek istenirse, açıklama kısmına gerekli bilgiler yazılır.",Genel
+Satırlar kısmına nasıl giriş yapılır?,Açıklama girildim,Üst tarafta bulunan Satırlar kısmından günlüğün içine giriş yapılır.,Genel
+Günlük satırlarında ilk satıra ne yazılır?,,Hangi madde koduna giriş yapılacaksa ilk satıra o madde kodu yazılır ve miktar alanı mutlaka + olmalıdır.,Genel
+İlk satırda hangi bilgiler belirtilmelidir?,Madde kodu ve + miktar girildi,"İlgili tesis, ambar ve kalite statüsü bilgileri doğru şekilde belirtilmelidir.",Stok_Yonetimi
+İkinci satıra stok çıkışı nasıl girilir?,Stok işlemi yapacağım,Stok çıkışı yapılacak madde kodu yazılır ve bu satırda miktar değeri – olarak girilir.,Stok_Yonetimi
+Stok çıkışı satırında hangi bilgiler doldurulmalıdır?,Stok işlemi yapacağım,"Çıkış yapılacak tesis, ambar ve kalite statüsü bilgileri de eksiksiz doldurulmalıdır.",Stok_Yonetimi
+Stok transfer işleminde en önemli husus nedir?,Stok işlemi yapacağım,Çıkış yapılacak kalemin negatif olarak belirtilmesi ve ürün reçetesi satırı kısmı tikli olmasıdır.,Stok_Yonetimi
+Giriş yapılacak madde kalemi nasıl girilmelidir?,İşlem adımlarını öğrenmek istiyorum,"Giriş yapılacak madde kaleminin pozitif olarak yazılması ve doğru tesis, ambar ve kalite statüsü bilgilerinin seçilmesi büyük önem taşır.",Stok_Yonetimi
+Axapta stok giriş ve çıkış sürecini baştan sona anlat,Stok işlemi yapacağım,"Stok ve Depo Yönetimi -> Günlükler -> Madde Hareketleri -> Stok Transferi (Reçete) açılır. New butonuna basılır. Adı alanı recete seçilir. Açıklama girilir. Satırlar'a girilir. İlk satıra giriş yapılacak madde kodu + miktar ile, tesis, ambar, kalite statüsü ile girilir. İkinci satıra çıkış yapılacak madde kodu – miktar ile, tesis, ambar, kalite statüsü ile girilir. Ürün reçetesi satırı tikli olmalıdır.",Stok_Yonetimi
+Madde grubu kısıtlaması için hangi modüle gidilir?,,Stok ve Depo Yönetimi modülüne gidilir.,Stok_Yonetimi
+Hareket günlüğünde kullanılmayacak madde grupları nerede ayarlanır?,Stok ve Depo Yönetimi modülündeyim,"Kurulum menüsünden Günlükler bölümüne, ardından Hareket günlüğünde kullanılmayacak madde grupları alanına gidilir.",Genel
+Madde grubu kısıtlaması nasıl oluşturulur?,Hareket günlüğünde kullanılmayacak madde grupları ekranındayım,Yeni butonu kullanılarak yeni bir kayıt oluşturulur ve hareket günlüğü üzerinde kullanılmak istenmeyen madde grubu seçilir.,Genel
+Kısıtlanmış madde grubu seçildiğinde ne olur?,Madde Hareketleri günlüğünde satır oluşturuyorum,"Eğer satırlarda parametrelerde belirlenen bir madde grubuna ait madde kartı seçilirse, sistem kullanıcıya bir uyarı verecektir.",Sistem_Ayarlari
+Madde grubu kısıtlaması kullanım sürecini anlat,,"“Stok ve Depo Yönetimi” modülünde “Kurulum” menüsünden “Günlükler” bölümüne, ardından “Hareket günlüğünde kullanılmayacak madde grupları” alanına gidilir. Buradan ilgili ekrana erişilir. Bu ekranda “Yeni” butonu kullanılarak yeni bir kayıt oluşturulur ve hareket günlüğü üzerinde kullanılmak istenmeyen madde grubu seçilir. Kullanım aşamasında, “Stok ve Depo Yönetimi” modülünden “Günlükler” menüsüne, ardından “Madde Hareketleri” bölümüne geçilerek “Hareket” seçeneği tıklanır. Açılan ekranda yeni bir günlük oluşturulur ve satır kısmına geçilir. ",Stok_Yonetimi
+Stok transfer günlüğü yetkilendirmesi neden gereklidir?,Stok işlemi yapacağım,"Stok giriş ve çıkışlarının yapılabilmesi için, ilgili kullanıcı veya kullanıcılara stok transfer günlüğü yetkilendirmesi yapılması gerekmektedir.",Stok_Yonetimi
+Stoklardan ürün çıkışı için hangi alan kullanılır?,Stok işlemi yapacağım,Stok ve Depo Yönetimi modülünden Günlükler sekmesinde bulunan Madde Hareketleri ve Stok Transferi (Reçete) alanları kullanılır.,Stok_Yonetimi
+Adı alanına recete seçildikten sonra ne yapılır?,,Açıklama kısmına işlem yapılacak ürünle ilgili açıklama yazılır.,Genel
+Satırlar butonuna ne zaman basılır?,Adı ve Açıklama alanları dolduruldu,Üst kısımda yer alan Satırlar butonuna basılarak günlüğün içerisine girilir.,Genel
+Günlük satırlarında ilk satırın önemi nedir?,,İlk oluşturulan satırın stok girişi yapılacak olan maddeye ait olmasıdır.,Stok_Yonetimi
+Madde kodu kalite statüsüne tabi ise ne yapılmalıdır?,Madde kodu giriyorum,Eğer madde kodu kalite statüsüne tabi ise uygun kalite statüsü seçilmelidir.,Genel
+Kalite statüsüne tabi olmayan ürünler için ne yapılır?,,Statüye tabi olmayan ürünler için kalite statüsü alanı boş bırakılmalıdır.,Genel
+Stok çıkışı yapılacak madde kodu nasıl girilir?,Stok girişi satırı tamamlandı,"Aynı günlük içerisinde yeni bir satır oluşturularak, stok çıkışı yapılacak madde kodu girilir. Çıkış yapılacak miktar, başında eksi (-) işareti olacak şekilde yazılır.",Stok_Yonetimi
+Deftere Naklet butonu ne zaman kullanılır?,Tüm satırlar tamamlandı,"Tesis, ambar ve kalite statüsü alanları da doldurulduktan sonra, üst kısımda bulunan Deftere Naklet butonuna basılır.",Stok_Yonetimi
+Deftere Naklet butonuna bastıktan sonra ne olur?,,Bu işlemle birlikte stoklardan giriş ve çıkış işlemleri tamamlanmış olur.,Stok_Yonetimi
+Ürün reçetesi satırındaki işaret ne zaman kaldırılmamalıdır?,,"Stoklardan çıkışı yapılacak ürünün, ürün reçetesi satırında bulunan işaret kesinlikle kaldırılmamalıdır.",Stok_Yonetimi
+Stoklardan ürün giriş ve çıkış sürecini detaylı anlat,Stok işlemi yapacağım,"Stok ve Depo Yönetimi -> Günlükler -> Madde Hareketleri -> Stok Transferi (Reçete) açılır. Sol üst köşeden New butonuna basılır. Adı alanına recete, Açıklama kısmına bilgi girilir. Satırlar butonuna basılır. New ile yeni satır oluşturulur. İlk satıra stok girişi yapılacak madde kodu + miktar, tesis, ambar, kalite statüsü girilir. İkinci satıra stok çıkışı yapılacak madde kodu – miktar ile girilir, ürün reçetesi satırı tikli olmalıdır. Deftere Naklet butonuna basılır.",Stok_Yonetimi
+Aynı tesis içinde ambarlar arası stok transferi için ne yapılır?,Stok işlemi yapacağım,Stok ve Depo Yönetimi modülünde belirli işlem adımlarının takip edilmesi gerekmektedir.,Stok_Yonetimi
+Sevkiyat şeflikleri stok transferini ne zaman kullanır?,Stok işlemi yapacağım,"Üretimden sevkiyat işlemleri esnasında, Günlüklere gelmeyen madde kodları için uygulanmalıdır.",Stok_Yonetimi
+Stok transferinde kalite statüsü ne olmalıdır?,Stok işlemi yapacağım,Transferi yapılacak madde kodunun kalite statüsünün KABUL olması gerekmektedir.,Stok_Yonetimi
+Stok transferi için ambar numarası ne olmalıdır?,Stok işlemi yapacağım,Ambar numarasının 13 olarak tanımlanmış bulunması gerekmektedir.,Stok_Yonetimi
+Serbest Bırakılan Ürünler bölümü nerede bulunur?,,Ürün Bilgi Yönetimi modülünde yer alır.,Genel
+Eldeki Stok kısmına nasıl gidilir?,Serbest Bırakılan Ürünler'de ürünü seçtim,İlgili ürün seçildikten sonra Eldeki Stok kısmına gidilir.,Stok_Yonetimi
+Boyutların Görünümü alanında hangi boyutlar seçilmelidir?,Eldeki Stok ekranındayım,"Madde Kodu, Ebat, Tesis, Ambar, Konum, Parti Numarası, Seri Numarası, Miktar<>0, Kalite Statüsü alanlarının seçili olması gerekmektedir.",Stok_Yonetimi
+CTRL + G kısayolu ne işe yarar?,Boyutların Görünümü ayarlandı,Filtre ekranı açmak için kullanılır.,Genel
+Filtre ekranında hangi kriterler seçilir?,,"Kalite statüsü KABUL olan, tesisi ve ambarı 13 olan kayıtlar seçilir.",Stok_Yonetimi
+CTRL + T kısayolu ne işe yarar?,Filtreleme tamamlandı,Excel'e aktarma işlemi yapmak için kullanılır.,Genel
+Excel'e aktarılan veriler ne için kullanılır?,,Excel'e aktarılan veriler kullanılarak yeni bir Excel sayfası açılır ve ERP'den talep edilen hazır şablon doldurulur.,Genel
+Transfer alanına nasıl ulaşılır?,Stok ve Depo Yönetimi modülündeyim,"Sırasıyla Günlükler, Madde Hareketleri ve Transfer alanlarına ulaşılır.",Stok_Yonetimi
+Excel'den içeri aktar seçeneği ne zaman kullanılır?,Transfer günlüğü oluşturdum ve Satırlar'a girdim,"Açılan ekranda Excel'den içeri aktar seçeneğine tıklanır, oluşturulan Excel dosyası seçilir ve onay verilir.",Genel
+Aynı tesis içi ambarlar arası stok transfer sürecini anlat,Stok işlemi yapacağım,"Ürün Bilgi Yönetimi -> Serbest Bırakılan Ürünler'den ürün bulunur. Eldeki Stok'a gidilir. Boyutların Görünümü'nde gerekli alanlar seçilir. CTRL + G ile filtre açılır, kalite statüsü KABUL, ambar 13 olan kayıtlar filtrelenir. CTRL + T ile Excel'e aktarılır. Hazır şablon doldurulur. Stok ve Depo Yönetimi -> Günlükler -> Madde Hareketleri -> Transfer'e gidilir. Yeni günlük oluşturulur. Satırlar'a girilir. Excel'den içeri aktar ile dosya yüklenir. Deftere Nakil yapılır.",Stok_Yonetimi
+Açık üretim emirleri raporu ne yapar?,,Açık üretim emirlerinin .csv uzantılı dosya oluşturup belirtilen mail listesindeki kişilere gönderir.,Uretim_Surecleri
+TO-CC mail atma tipleri ne için kullanılır?,,Mail gönderilecek kişileri eklemek için kullanılır.,Genel
+Açık Satış Siparişleri Excel Kurulum ne işe yarar?,,Açık Satış Siparişleri için oluşturulacak .csv uzantılı dokümanın hangi sıklıkla oluşturulacağı ayarlarını yapar.,Genel
+Açık İrsaliye Satırları Excel Kurulumu nasıl yapılır?,İşlem adımlarını öğrenmek istiyorum,“Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık İrsaliye Satırları Excel Kurulumu” a tıklanır. Açılan sekmede “Açık İrsaliye Satırları” için oluşturulacak .csv uzantılı dokümanın hangi sıklıkla oluşturulacağı ayarlarını yapıyoruz.,Mali_Islemler
+Açık İrsaliye Satırları Mail Kurulum nasıl yapılır?,İşlem adımlarını öğrenmek istiyorum,“Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık İrsaliye Satırları Mail Kurulum” a tıklanır. Açılan sekmede “Açık İrsaliye Siparişleri” için oluşturulan .csv uzantılı dokümanın hangi sıklıkla 1.Adımda (1. Adım “Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık Üretim Emirleri- Satış- İrsaliye Kurulum” a tıklanır. “Referans” alanında “Üretim- Satış Siparişi -Satınalma Siparişi” tiplerinden birinin seçilmesi ile birlikte alt kısımda TO-CC mail atma tiplerini seçerek kişileri ekliyoruz. Bu işlemlerin sonunda oluşturduğumuz listelere mail giderek bildirimleri yapacaktır.) oluşturulan listedeki kişilere göndereceğini ayarlarını yapıyoruz.,Mali_Islemler
+Açık Üretim Emirleri Excel Kurulumu nasıl yapılır?,İşlem adımlarını öğrenmek istiyorum,“Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık Üretim Emirleri Excel Kurulumu” a tıklanır. Açılan sekmede “Açık Üretim Satırları” için oluşturulacak .csv uzantılı dokümanın hangi sıklıkla oluşturulacağı ayarlarını yapıyoruz.,Mali_Islemler
+Açık Üretim Emirleri Mail Kurulum nasıl yapılır?,İşlem adımlarını öğrenmek istiyorum,“Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık Üretim Emirleri Mail Kurulum” a tıklanır. Açılan sekmede “Açık Üretim Siparişleri” için oluşturulan .csv uzantılı dokümanın hangi sıklıkla 1.Adımda (1. Adım “Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık Üretim Emirleri- Satış- İrsaliye Kurulum” a tıklanır. “Referans” alanında “Üretim- Satış Siparişi -Satınalma Siparişi” tiplerinden birinin seçilmesi ile birlikte alt kısımda TO-CC mail atma tiplerini seçerek kişileri ekliyoruz. Bu işlemlerin sonunda oluşturduğumuz listelere mail giderek bildirimleri yapacaktır.) oluşturulan listedeki kişilere göndereceğini ayarlarını yapıyoruz.,Mali_Islemler
+Açık Satış Siparişleri Excel Kurulumu nasıl yapılır?,İşlem adımlarını öğrenmek istiyorum,“Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık Satış Satırları Excel Kurulumu” a tıklanır. Açılan sekmede “Açık Satış Satırları” için oluşturulacak .csv uzantılı dokümanın hangi sıklıkla oluşturulacağı ayarlarını yapıyoruz.,Mali_Islemler
+Açık Satış Siparişleri Mail Kurulum nasıl yapılır?,İşlem adımlarını öğrenmek istiyorum,“Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık Satış Siparişleri Mail Kurulum” a tıklanır. Açılan sekmede “Açık Satış Siparişleri” için oluşturulan .csv uzantılı dokümanın hangi sıklıkla 1.Adımda (1. Adım “Sistem Yönetimi” modülünde yer alan “Dönemsel” sekmesinden “E-Posta İşleme” alanından “Açık Üretim Emirleri- Satış- İrsaliye Kurulum” a tıklanır. “Referans” alanında “Üretim- Satış Siparişi -Satınalma Siparişi” tiplerinden birinin seçilmesi ile birlikte alt kısımda TO-CC mail atma tiplerini seçerek kişileri ekliyoruz. Bu işlemlerin sonunda oluşturduğumuz listelere mail giderek bildirimleri yapacaktır.) oluşturulan listedeki kişilere göndereceğini ayarlarını yapıyoruz.,Mali_Islemler
+470'li madde kodları neyi ifade eder?,,2. Kalite madde kodlarını ifade eder.,Genel
+Hurda Statüsü nedir?,,"Kullanılamaz durumda olan, atık veya hurdaya ayrılmış ürünlerin kalite durumunu gösteren statüdür.",Tanimlar
+Recete seçimi neden yapılır?,Stok Transfer günlüğü oluşturuyorum,Reçete bazlı stok transfer işlemi yapılacağını belirtmek için recete seçimi yapılır.,Stok_Yonetimi
+Birim dönüşümü ne demektir?,,Farklı ölçü birimleri arasındaki çevrim oranıdır (örneğin adet to kg).,Tanimlar
++ ve - işaretlerinin stok hareketlerindeki anlamı nedir?,Stok işlemi yapacağım,"+ işareti stok girişini (artış), - işareti stok çıkışını (azalış) ifade eder.",Stok_Yonetimi
+Kalite statüsü ne zaman seçilir?,Stok transfer satırı oluşturuyorum,"Madde kodu kalite statüsüne tabi ise (Kabul, Hurda, Red vb.) uygun kalite statüsü seçilmelidir.",Genel
+Tesis ve Ambar bilgileri neden önemlidir?,Ambar işlemi yapacağım,Stok hareketlerinin doğru lokasyonda kaydedilmesi ve stok takibinin doğru yapılması için kritiktir.,Stok_Yonetimi
+Günlük satırlarında ürün reçetesi tikinin önemi nedir?,,Çıkış yapılan kalemin reçete bazlı işlemde kullanıldığını gösterir ve sistem hesaplamalarını doğru yapar.,Tanimlar
+Madde grubu kısıtlaması neden konulur?,,Belirli madde gruplarının yanlışlıkla hareket günlüklerinde kullanılmasını engellemek için konulur.,Genel
+Hareket günlüğü nedir?,,"Stok giriş, çıkış ve transfer işlemlerinin kaydedildiği günlük tipidir.",Stok_Yonetimi
+New (Yeni) butonunun işlevi nedir?,,"Yeni bir kayıt, satır veya günlük oluşturmak için kullanılır.",Tanimlar
+Satırlar butonu ne zaman kullanılır?,Günlük oluşturdum,Günlüğün detay satırlarına girmek ve madde kodlarını eklemek için kullanılır.,Genel
+Deftere Naklet ne demektir?,,Oluşturulan günlük kayıtlarının sisteme işlenmesi ve stokların güncellenmesi anlamına gelir.,Stok_Yonetimi
+Serbest Bırakılan Ürünler ne demektir?,,"Kullanıma hazır, sisteme tanımlanmış ve işlem görebilir durumda olan ürünlerdir.",Tanimlar
+Eldeki Stok ekranı neyi gösterir?,Stok işlemi yapacağım,"Seçilen ürünün hangi tesislerde, ambarlarda, hangi miktarlarda bulunduğunu gösterir.",Stok_Yonetimi
+Boyutların Görünümü ne işe yarar?,,"Stok sorgularken hangi bilgi kolonlarının (tesis, ambar, kalite vb.) görüntüleneceğini ayarlar.",Stok_Yonetimi
+Miktar<>0 filtresi ne anlama gelir?,,Sadece stok miktarı sıfırdan farklı olan kayıtların gösterilmesini sağlar.,Stok_Yonetimi
+Gelen faturada satıcıyı nasıl filtreleriz?," """""," "" “E-Fatura Entegrasyonu” modülünden “Ortak” ta yer alan “Gelen Faturalar” listesinde “Satıcı Hesabı” kısmından ister Satıcı Adı ister Satıcı Kodu ile filtreleme yapılarak istenilen bilgilere ulaşılabilir.""",Entegrasyonlar
+Sabit kıymet nedir? ,,İşletme faaliyetlerinin icrasında kullanılan ve faydası birden çok yıl süren kıymetler işletme duran varlıklarını oluşturur.,Tanimlar
+Zimmet onay grubu nedir?,,Axapta’ da bulunan bir kullanıcı grubu.,Sistem_Ayarlari
+İşbaşı-İşsonu Formu nedir?,,Personellerin herhangi sebepten kart basamadığı durumlarda bir üst amirinin manuel olarak Giriş-Çıkış hareketleri atabildiği formlardır.,Tanimlar
+PDKS Neden Kodu nedir?,,İşbaşı-İş sonu formlarının hangi sebeple oluşturulacağının yer aldığı maddelerdir. (Bu maddeler İK tarafından belirlenmektedir.),Tanimlar
+AOS1 nedir?,,Canlı Axapta Sistemi,Tanimlar
+SOT nedir?,SOT işlemi yapıyorum,Satınalma Ön Talebi,SOT_Islemleri
+CustPackingSlipJour Tablosu nedir?,,İrsaliyeye ait bilgilerin bulunduğu tablo.,Tanimlar
+CustPackingSlipTrans Tablosu nedir?,,İrsaliyeye satırlarına ait bilgilerin bulunduğu tablo.,Tanimlar
+BOM nedir?,,Reçete (Bill of Materials),Tanimlar
+BOMId nedir?,,Reçete Numarası,Tanimlar
+ItemId nedir?,,Reçete satırlarında bulunan maddelere ait madde kodu,Tanimlar
+BOMQty nedir?,,Reçete satırındaki madde kodundan ilgili birime bağlı ne kadar kullanıldığını gösterir miktar,Tanimlar
+Job nedir?,,Bir işlemi gerçekleştirmek için geçici kullanılan kod parçası.,Sistem_Ayarlari
+Erişim Noktası nedir? ,,Axapta' daki en küçük erişim tanımlaması,Tanimlar
+Masraf Formu nedir?,,"Masraf olarak kabul edilen giderlerin (Mesai yemek, Dış görev, Otopark vb) muhasebeye bildirmek için kullanılan formlardır.",Mali_Islemler
+Temsil Ağırlama nedir? ,,Dış birimlerdeki danışman vb kişilere yapılan masraf kalemidir.,Tanimlar
+Satınalma Siparişi nedir?,,"Satıcının alıcıya sağlayacağı mal veya hizmetler için türü, miktarı, nakliye koşullarını ve kararlaştırılan fiyatı belirten yasal bir belgedir. Sistemde Satınalma Modülünin içinde bulunmaktdır.",Tanimlar
+Satınalma Faturaları nedir?,Fatura işlemi yapıyorum,Satın alma işlemini kanıtladığı ve tedarikçiye ödeme yapma yükümlülüğünü işaret ettiği için belgedir.,Tanimlar
+sgmBidContractTable.ContDate nedir?,,Sözleşme tarihinin bulunduğu alan.,Tanimlar
+VendPackingSlipJour.DeliveryDate nedir?,,İrsaliye tarihlerinin bulunduğu alan.,Tanimlar
+VendTrans(VendTrans).AmountCur nedir?,,Para birimi tutarının bulunduğu alan.,Tanimlar
+Yevmiye Fişi nedir?,,İşletmede gerçekleşen mali işlemlerin muhasebe kayıt sistemine geçirilmesi için kullanılan belgedir.,Mali_Islemler
+Kabul Komisyon tutanağı nedir?,,Satınalma siparişi ile alınan ürünlerin belirtilen iki tarih arasındaki ürün tesis ve miktar bazlı ne kadar geldiğini gösteren tutanak formudur.,Tanimlar
+AXPVehicleRequestSystem nedir?,,Araç tahsis bilgilerinin olduğu form.,Arac_Yonetimi
+Sevk irsaliye eşleşmeşi nasıl yapılır?,İşlem adımlarını öğrenmek istiyorum,“Satınalma Yönetimi” modülünde “Tüm Satınalma Siparişleri” başlığında “Fatura” lardan “Yeni Fatura” bölümüne gelinir. Fatura ekranında “Sevk İrsaliyeleri eşleştir” bölümüne gelinir. Bu ekran üzerine “İrsaliye Aralığı” alanı eklenmiştir. İlgili irsaliyeler tek tek seçilip işaretlenerek irsaliye eşleşmesi yapılır.,Stok_Yonetimi
+Bütçe iade nasıl yapılır?,Bütçe işlemi yapacağım,Bütçeleme İade süreci için “İston Raporlar” modülünde “Satın Alma” başlığı altındaki “Bütçeleme raporuna” göre iade edilecek Bütçe belirlenir. İlgili bütçenin içine girilir. “Bütçe Toplamlar” bölümüne gelinir. Bütçeye ait miktarların olduğu bu bölümde Bütçe iade edilecek tutar 0’dan büyük ise Bütçe İade butonuna basılır. İade tipindeki yeni bütçe oluşturulur. İade bütçesi onaylanınca süreç tamamlanmış olur.,Mali_Islemler
+Bütçe iade sürecini anlat.,Bütçe işlemi yapacağım,Bütçeleme İade süreci için “İston Raporlar” modülünde “Satın Alma” başlığı altındaki “Bütçeleme raporuna” göre iade edilecek Bütçe belirlenir. İlgili bütçenin içine girilir. “Bütçe Toplamlar” bölümüne gelinir. Bütçeye ait miktarların olduğu bu bölümde Bütçe iade edilecek tutar 0’dan büyük ise Bütçe İade butonuna basılır. İade tipindeki yeni bütçe oluşturulur. İade bütçesi onaylanınca süreç tamamlanmış olur.,Mali_Islemler
+VPN Bağlantısı nasıl yapılır?,İşlem adımlarını öğrenmek istiyorum,"İlk adım olarak herhangi bir internet tarayıcısından https://vpn.iston.istanbul adresine girilir. Burada “Gelişmiş” butonuna basılarak ilerlenir. “vpn.iston.istanbul sitesine ilerle” yazısına tıklanarak devam edilir. Gelen Kullanıcı girişi ekranına şirket bilgisayarınızı açtığınız “kullanıcı adınız” ve “şifreniz” ile giriş yapılır. Giriş yapıldıktan sonra işletim sisteminize uygun olan program bilgisayara indirilir. İndirilen uygulama standart olarak Next Tuşlarına basılarak kolayca kurulur. Uygulama kurulduktan sonra ilk gelen ekrandaki “Please enter your portal adress” kısmına “vpn.iston.istanbul” yazılarak Connect butonuna basılır. Gelen sertifika bilgisine Continue denilerek devam edilir. Daha sonra kullanıcı adı şifre ekranı gelir, bu ekranda şirket bilgisayarınızı açtığınız kullanıcı adınız ve şifreniz girilmelidir. Bilgileriniz doğru girilmiş ve VPN yetkiniz var ise İSTON A.Ş. Hoş geldiniz Ekranı çıkar bundan sonra şirket ağında çalışabilirsiniz.",Sistem_Ayarlari
+VPN nedir?,,"Virtual Private Network (Sanal Özel Ağ) demektir. İnternete bağlanırken araya güvenli ve şifrelenmiş bir “tünel” ekleyerek hem verilerinizi korur hem de internete sanki başka bir konumdan bağlanıyormuşsunuz gibi görünmenizi sağlar. Normalde internette dolaşırken IP adresiniz (dijital kimliğiniz) ve konumunuz görülebilir, fakat VPN bunu gizler.",Entegrasyonlar
+Tesisler arası transfer işlemi öncesi ne kontrol edilmelidir?,,İlgili ambarlar arasında kullanıcının transfer yetkisine sahip olup olmadığının kontrol edilmesi gerekmektedir.,Stok_Yonetimi
+Tesis - Ambarcı Eşleştirme ekranı nerede bulunur?,Ambar işlemi yapacağım,Satınalma Yönetimi modülünde yer alan Kurulum başlığı altındaki Tesis – Ambarcı Eşleştirme ekranında bulunur.,Stok_Yonetimi
+Transfer yetkisi için hangi yetki tipi verilmelidir?,Tesis - Ambarcı Eşleştirme ekranındayım,Transfer emri yetki tipi verilmelidir.,Stok_Yonetimi
+Kaynak ambar ne demektir?,Ambar işlemi yapacağım,Gönderen tesisteki ambarı temsil eder.,Stok_Yonetimi
+Hedef ambar ne anlama gelir?,Ambar işlemi yapacağım,Gönderilen tesisteki ambarı temsil eder.,Stok_Yonetimi
+Transfer Emirleri ekranına nasıl ulaşılır?,İşlem adımlarını öğrenmek istiyorum,Stok ve Depo Yönetimi modülündeki Dönemsel başlığı altından Transfer Emirleri seçilerek ulaşılır.,Stok_Yonetimi
+Yeni transfer emri nasıl oluşturulur?,Transfer Emirleri ekranındayım,Üst kısımda bulunan Yeni (New) butonuna tıklanarak yeni bir transfer emri oluşturulur.,Stok_Yonetimi
+STRF kaydında ilk statü ne olarak belirlenir?,Transfer emri oluşturdum,İlk statü Oluşturuldu olarak belirlenir.,Genel
+Transfer edilecek ürünler için ne yapılabilir?,STRF kaydı oluşturuldu,"Bu aşamada, transfer edilecek ürünler için satır eklenebilir.",Stok_Yonetimi
+Boyut bilgileri hangi alanlara girilir?,Transfer satırı ekliyorum,Kalite statüsü ve seri numarası (barkod numarası) ilgili alanlara girilir.,Genel
+Şimdi sevk et kısmına ne yazılır?,Boyut bilgileri girildi,Miktar bilgisi yazılır.,Genel
+Sevk Transfer Emrine nasıl geçilir?,Miktar bilgisi girildi,Deftere Nakil sekmesinden Sevk Transfer Emrine basılır.,Stok_Yonetimi
+Sevk Transfer Emrine basıldıktan sonra hangi işlemler yapılır?,,Plaka bilgisi seçilir ve Satırları düzenle seçeneği işaretlenir.,Stok_Yonetimi
+OK butonuna basıldığında gönderilen ürün nereye düşer?,Sevk işlemi tamamlandı,Gönderilen ürün 90 numaralı ambardaki stoğa düşer ve sistemde iki ambar arasında bir yerde bekleyen durumuna geçer.,Stok_Yonetimi
+90 numaralı ambar ne için kullanılır?,Ambar işlemi yapacağım,Kamyon ambarı olarak kullanılır ve transferdeki ürünler burada reserve (rezerve) durumda bekler.,Stok_Yonetimi
+Reserve ne demektir?,Stok hareketlerini inceliyorum,"Rezerve edilmiş, fiziksel stok olarak değil sistem üzerinde ayrılmış şekilde bekleyen durumu ifade eder.",Stok_Yonetimi
+Alıcı tesisin transfer emri yetkisi neden gereklidir?,,Alıcı tesisin de aynı şekilde transfer emri yetkisine sahip olması gerekir. Bu yetki olmadan karşı tesis işlemi tamamlayamaz.,Stok_Yonetimi
+Transfer işlemi tamamlandığında ne olur?,,Stok durumu her iki tesiste de güncellenmiş olur.,Stok_Yonetimi
+Tesisler arası transfer süreci adım adım nasıldır?,İşlem adımlarını öğrenmek istiyorum,"Satınalma Yönetimi -> Kurulum -> Tesis-Ambarcı Eşleştirme'den yetki kontrol edilir. Stok ve Depo Yönetimi -> Dönemsel -> Transfer Emirleri açılır. Yeni butonuna basılır. Ambarlar seçilir, statü Oluşturuldu olur. Satır eklenir. Kalite statüsü ve seri numarası girilir. Şimdi sevk et'e miktar yazılır. Deftere Nakil -> Sevk Transfer Emrine basılır. Plaka seçilir, Satırları düzenle işaretlenir. OK'a basılır. Ürün 90 numaralı ambarda reserve durumda bekler.",Stok_Yonetimi
+Stok Transfer Günlüğü yetki tipi ne sağlar?,Stok işlemi yapacağım,İlgili ambarlar arasında irsaliye kesmeden de transfer işlemi yapabilme yetkisi sağlar.,Stok_Yonetimi
+İrsaliyesiz transfer için hangi ekrana gidilir?,Stok Transfer Günlüğü yetkisine sahibim,Stok ve Depo Yönetimi modülünde yer alan Günlükler başlığı altındaki Transfer ekranına gidilir.,Stok_Yonetimi
+Transfer ekranında satırlar sekmesine nasıl geçilir?,Transfer ekranındayım,Üst kısımda yer alan Yeni (New) butonuna tıklanarak Satırlar sekmesine geçilir.,Stok_Yonetimi
+İlk ambar ne demektir?,Transfer satırı oluşturuyorum,Malzemenin bulunduğu ambardır.,Stok_Yonetimi
+Son ambar ne anlama gelir?,Ambar işlemi yapacağım,Malzemenin gönderileceği ambardır.,Stok_Yonetimi
+İlk seri numarası ve son seri numarası alanları ne için kullanılır?,İlk ve son ambar girildi,Transfer edilecek malzemenin seri numaraları girilir.,Stok_Yonetimi
+Stok Transfer Günlüğü ile transfer sürecini anlat,Stok işlemi yapacağım,"Stok ve Depo Yönetimi -> Günlükler -> Transfer açılır. New butonuna basılır. Satırlar sekmesine geçilir. Malzeme kodu, ilk ambar ve son ambar girilir. İlk seri numarası ve son seri numarası girilir. Deftere Nakil butonuna basılarak işlem onaylanır.",Stok_Yonetimi
+Teslimatın başka tesise yapılması ne demektir?,,"Fiziksel bir taşıma yapılmıyor, yalnızca irsaliye üzerinden sistemsel bir stok aktarımı yapılmasıdır.",Stok_Yonetimi
+İrsaliyesiz stok aktarımı ne zaman kullanılır?,Stok işlemi yapacağım,Fiziksel olmayan stokların sistemde aktarılması gerektiğinde kullanılır.,Stok_Yonetimi
+Karşı tarafın onayı olmadan STRF aktarımı ne demektir?,,Hem gönderim hem de karşı taraf adına kabul işlemini tek başına gerçekleştirebilme durumudur.,Tanimlar
+Karşı taraf onayı olmadan transfer yapılabilir mi?,Transfer emri yetkisi var,"Evet, kullanıcı hem gönderim hem de karşı taraf adına kabul işlemini tek başına gerçekleştirebilir.",Stok_Yonetimi
+Teslimat bakiyesi ne demektir?,,"Bir tedarikçi ya da gönderici tarafından teslim edilmesi taahhüt edilen toplam ürün miktarının, hâlihazırda teslim edilmemiş ve henüz alıcıya ulaştırılması beklenen kısmıdır.",Tanimlar
+Proje kopyalama için hangi modüle gidilir?,Proje üzerinde çalışıyorum,Proje Yönetimi ve Muhasebe modülüne gidilir.,Mali_Islemler
+Tüm Projeler alanına nasıl ulaşılır?,Proje Yönetimi ve Muhasebe modülündeyim,Ortak başlığı altındaki Projeler sekmesinden Tüm Projeler alanına girilir.,Proje_Yonetimi
+Proje kopyala seçeneği nerede bulunur?,Kopyalanacak proje seçildi,Üst kısımdaki Proje sekmesinden Proje kopyala seçeneğine tıklanır.,Proje_Yonetimi
+Proje kopyala ekranında ilk adım nedir?,Proje kopyala seçildi,İleri butonuna basılarak devam edilir.,Proje_Yonetimi
+Proje Parametreleri kısmında ne seçilir?,Proje üzerinde çalışıyorum,Şablon olarak kopyalanacak proje ve bu projenin hangi ana proje altında yer alacağı bilgileri seçilir.,Proje_Yonetimi
+Şablon adını kullan seçeneği ne zaman işaretlenir?,Proje Parametreleri ekranındayım,Proje adının aynı şekilde kopyalanması isteniyorsa işaretlenir.,Proje_Yonetimi
+Proje adı nasıl değiştirilebilir?,Farklı bir isim vermek istiyorum,Proje adı alanına yeni bir isim girilebilir. Proje oluşturulduktan sonra istenirse sonradan da değiştirilebilir.,Proje_Yonetimi
+Genel Bilgileri Kopyala sekmesinde hangi alanlar doldurulur?,,"Planlanan başlangıç, fiili ve planlanan bitiş tarihleri gibi alanlar doldurulur.",Genel
+Adresi Kopyala kısmında ne yapılır?,Genel Bilgileri Kopyala tamamlandı,Teslimat adresi seçilerek İleri butonuna basılır.,Genel
+Sıralamayı ve Boyutu Kopyala ekranında ne yapılır?,,Herhangi bir işlem yapılmadan ilerlenir.,Genel
+İlişkileri Kopyala sekmesinde hangi buton kullanılır?,,Tümünü Seç butonuna basıldıktan sonra İleri seçeneğiyle devam edilir.,Genel
+Projeyi Düzenle kısmında ne görülür?,İlişkileri Kopyala tamamlandı,Yeni proje numarası ve buna bağlı alt projelerin oluştuğu görülür.,Proje_Yonetimi
+Proje kopyalama işlemi ne kadar sürer?,Proje üzerinde çalışıyorum,"Yaklaşık 1,5 – 2 saat sürer.",Proje_Yonetimi
+Proje kopyalama sırasında ne yapılmamalıdır?,Proje kopyalama başlatıldı,Bu süreçte proje oluşturma işlemi yapılan oturumda başka bir işlem yapılmaması önerilir.,Proje_Yonetimi
+Proje kopyalama işleminin nerede yapılması önerilir?,Proje üzerinde çalışıyorum,İşlemin terminal server üzerinden gerçekleştirilmesi daha sağlıklı bir yöntem olacaktır.,Proje_Yonetimi
+Proje kopyalama sürecini baştan sona anlat,Proje üzerinde çalışıyorum,"Proje Yönetimi ve Muhasebe -> Ortak -> Projeler -> Tüm Projeler'e girilir. Kopyalanacak projeye tıklanır. Proje sekmesinden Proje kopyala seçilir. İleri'ye basılır. Proje Parametrelerinde şablon ve ana proje seçilir. Şablon adını kullan veya yeni ad girilir. Genel Bilgileri Kopyala'da tarihler doldurulur. Adresi Kopyala'da teslimat adresi seçilir. Sıralamayı ve Boyutu Kopyala'dan ilerlenir. İlişkileri Kopyala'da Tümünü Seç ile ilerlenir. Projeyi Düzenle'de İleri. Tamamlandı'da Son seçilir. 1,5-2 saat beklenir.",Mali_Islemler
+İSKİ borçlu projesine nasıl erişilir?,Projeden irsaliye kopyalayacağım,İSKİ firmasına ait açılmış borçlu projeye girilir. Proje kodları yıllara göre farklılık gösterebilir.,Proje_Yonetimi
+İhaleye Mal Verme Siparişleri seçeneği nerede bulunur?,Kopyalanacak alt proje seçildi,Ekranın üst kısmında yer alan İşlevler sekmesinden İhaleye Mal Verme Siparişleri seçeneğine tıklanır.,Genel
+Satış Siparişi Oluştur (Seçimli) seçeneği nasıl kullanılır?,İMV'ler görüntülendi,İlgili projeye ait herhangi bir İMV seçilerek İşlevler menüsünden Satış Siparişi Oluştur (Seçimli) seçeneği tıklanır.,Proje_Yonetimi
+Proje Kodunu Giriniz ekranında ne yazılır?,Satış Siparişi Oluştur seçildi,Yeni açılan İSKİ projesinin kodu girilir.,Proje_Yonetimi
+Proje kodu örneği ver,Eski proje 001-0219-04-032-0001,Yeni proje kodu 001-0222-04-032-0001 şeklinde yazılmalıdır.,Proje_Yonetimi
+Başlangıç Tarihi alanına ne yazılır?,Proje kodu girildi,Borçlu projeden malzeme teslimatının başladığı tarih yazılır.,Proje_Yonetimi
+Bitiş tarihi alanına ne girilir?,,Borçlu projeye en son malzeme verilen tarih girilir.,Proje_Yonetimi
+Getir (Hakediş Olmayan) butonu ne işe yarar?,Tarihler girildi,Bu tarih aralığında verilmiş irsaliyeleri listeler.,Stok_Yonetimi
+Tümünü Seç butonundan sonra ne yapılır?,İrsaliyeler listelendi,Tümünü Seç butonuna basılarak tüm kayıtlar seçilir ve ardından OK butonuna tıklanır.,Genel
+Projeden irsaliye kopyalama sonucu ne olur?,Proje üzerinde çalışıyorum,"İrsaliyeler ve ilgili alt projede yer alan teslimat bakiyesi bulunan tüm sipariş satırları, yeni açılan projeye başarıyla kopyalanır.",Stok_Yonetimi
+Projeden irsaliye kopyalama sürecini anlat,Proje üzerinde çalışıyorum,İSKİ borçlu projesine girilir. İhale projesine ait kopyalanacak alt proje seçilir. İşlevler -> İhaleye Mal Verme Siparişleri tıklanır. İMV seçilir ve İşlevler -> Satış Siparişi Oluştur (Seçimli) seçilir. Yeni proje kodu girilir. Başlangıç ve bitiş tarihleri yazılır. Getir (Hakediş Olmayan) butonuna basılır. Tümünü Seç ile OK'a tıklanır.,Stok_Yonetimi
+Üretim malzeme çekme listelerinin sarf işlemi için hangi modüle gidilir?,,Üretim Kontrolü modülüne gidilir.,Uretim_Surecleri
+Santral Kayıtları alanına nasıl ulaşılır?,Üretim Kontrolü modülündeyim,Ortak başlığı altındaki Üretim yürütme sekmesinden Santral Kayıtları alanı açılır.,Uretim_Surecleri
+Santral Kayıtları ekranında ilk adım nedir?,,Sol üst köşede bulunan Yeni sekmesine tıklanır.,Uretim_Surecleri
+Santral kaydı oluştururken hangi bilgiler girilir?,Yeni butonuna bastım,"Sarf işleminin yapılacağı tarih, vardiya ve iş merkezi grubu bilgileri girilir.",Uretim_Surecleri
+Sorgula butonu ne zaman kullanılır?,"Tarih, vardiya ve iş merkezi grubu girildi","Sol üst köşede yer alan filtre alanlarına tekrar tarih, vardiya, tesis ve iş merkezi grubu bilgileri yazılır ve Sorgula butonuna basılır.",Genel
+Sorgulama sonucu ne görüntülenir?,Sorgula butonuna bastım,Belirlenen tarih ve vardiyada ilgili iş merkezi grubuna ait iş merkezlerinde bulunan üretim emirlerindeki reçetelere göre toplamda kaç metreküp (m³) malzeme kullanılması gerektiğini gösteren bilgiler listelenir.,Uretim_Surecleri
+Tüketim alanı ne için kullanılır?,,Hazır beton santrallerinde belirli bir gün ve reçete için kullanılan metreküp miktarını manuel olarak girmeye yarar.,Uretim_Surecleri
+Tüketim alanının amacı nedir?,,Kullanıcı tarafından girilen verilerin sistemsel tüketim değerleriyle karşılaştırılmasına imkân tanır.,Sistem_Ayarlari
+Manuel tetikleme ne zaman yapılır?,Reçete miktarları görüntülendi,"Kullanıcı, manuel tetikleme yaparak belirli bir tüketim miktarını girdiğinde sistem bu veriyi baz alarak ilgili malzemeler üzerinde otomatik değerlendirme yapar.",Sistem_Ayarlari
+Satıra tıklandığında ne görüntülenir?,,Seçilen üretim emrinde o malzemeden ne kadar kullanılması gerektiğini ve tüketim değerinin girilmesinin ardından santral verilerine göre fiilen ne kadar kullanıldığını gösteren bilgiler görüntülenir.,Uretim_Surecleri
+Tüketim miktarları hangi birimle girilir?,,Metreküp (m³) cinsinden girilir.,Genel
+Onayla butonuna ne zaman basılır?,Tüketim miktarları girildi,Tüketim miktarları m³ cinsinden girildikten sonra ekranın üst kısmında bulunan Onayla butonuna basılır.,Genel
+Onay ekranında ne yapılır?,Onayla butonuna bastım,Sistem tarafından reçeteden getirilen teklif miktarı yerine santrallerden alınan verilere göre işlenen tüketim miktarı m³ cinsinden yazılır ve Ok butonuna basılır.,Uretim_Surecleri
+Evet seçeneği işaretlendiğinde ne olur?,Bilgi ekranı göründü,Reçeteler tüketim verilerine göre güncellenmiş olur.,Genel
+Dağıt butonu ne zaman kullanılır?,Reçeteler güncellendi,"Güncellenen reçetelere bağlı olarak, ekranın üst kısmında bulunan Dağıt butonuna tıklanır.",Genel
+Malzeme çekme listesi deftere nakledilsin mi seçeneği ne yapar?,Dağıt butonuna bastım,Bu seçenek işaretlenirse malzeme çekme listelerinin sarf işlemi tamamlanır.,Uretim_Surecleri
+MÇL'leri Deftere Naklet butonu ne zaman kullanılır?,Malzeme çekme listesi deftere nakil seçeneği işaretlenmedi,Bu işlem daha sonra ekranın üst kısmındaki MÇL'leri Deftere Naklet butonu aracılığıyla manuel olarak gerçekleştirilebilir.,Genel
+Santral dağıtım kayıtları sürecini anlat,,"Üretim Kontrolü -> Ortak -> Üretim yürütme -> Santral Kayıtları açılır. Yeni'ye tıklanır. Tarih, vardiya, iş merkezi grubu girilir. Filtre alanlarına bilgiler yazılır ve Sorgula'ya basılır. Reçete miktarları listelenir. Tüketim alanına manuel m³ değerleri girilir. Onayla butonuna basılır. Santral verilerine göre tüketim miktarı yazılır, Ok. Evet seçeneği işaretlenir. Dağıt butonuna tıklanır. Malzeme çekme listesi deftere nakledilsin mi işaretlenir ve Ok.",Uretim_Surecleri
+Bakım siparişleri raporu için hangi sorgu kullanılabilir?,,Fiş hareketleri sorgusu kullanılabilir.,Genel
+Bakım siparişleri raporunda hangi filtrelemeler yapılabilir?,,"BKS numarasına, tarih aralığına ve maliyet merkezine göre filtreleme yapılabilir.",Mali_Islemler
+Bakım siparişleri raporunda hangi bilgiler yer almalıdır?,,"BKS numarası, başlangıç tarihi, bitiş tarihi, bakım süresi, bakım yapan personel bilgisi ve bakım yapılan şeflik bilgileri yer almalıdır.",Genel
+BKS numarası nereden alınır?,,Bakım yönetimi modülünde Ortak başlığı altında yer alan Bakım Siparişleri alanından seçilen aya ait tüm BKS numaralarının getirildiği bölümden alınır.,Genel
+Başlangıç tarihi nereden alınır?,Bakım siparişi raporlama yapıyorum,İlgili BKS numarasının güncelleştir başlığı altındaki başlama tarihi ve başlama saati bölümlerinden elde edilir.,Genel
+Bitiş tarihi nereden alınır?,,Tamamlanma tarihi ve tamamlanma saati bölümlerinden alınır.,Genel
+Bakım süresi bilgisi nereden gelir?,,Bakım siparişleri menüsünde yer alan gerçekleşen sekmesi altındaki toplam bakım zamanı alanından alınır.,Genel
+Bakım yapan personel bilgisi nerede bulunur?,,Bakım siparişleri menüsünde hareket sekmesi altındaki işçilik sarfı bölümünde bulunan çalışan numarası veya çalışan adı alanından elde edilir.,Genel
+Bakım yapılan şeflik bilgisi nereden alınır?,,Bakım siparişleri menüsünde ekipman numarası ve iş merkezi bölümlerinde bulunan mali boyutlar alanından alınır.,Mali_Islemler
+Maliyet merkezi bilgisi nerede görüntülenir?,Mali boyutlar alanındayım,Maliyet merkezi numarası ve adı görüntülenir.,Mali_Islemler
+Kullanıcı aylık bakım raporlamasını nasıl yapar?,İşlem adımlarını öğrenmek istiyorum,Her ay tarih filtresi uygulayarak toplam işçilik süresini ve bu sürenin hangi departmanlarda ne oranda gerçekleştiğini Excel'e aktarabilir.,Sistem_Ayarlari
+Satınalma talepleri mali boyut güncelleme için ilk adım nedir?,Mali işlem yapıyorum,SOT açma işlemi yapılır ve başlık kısmına yeni ekle'den ÇALIŞAN bölümünde maliyet oluşması gereken birimden ilgili kişi seçilir.,SOT_Islemleri
+Çalışan eklendikten sonra ne yapılır?,ÇALIŞAN seçildi,Satır Ekle denilir ve ilgili Hizmet kalemi seçilir.,Genel
+Mali boyutlar ne zaman kontrol edilir?,Hizmet kalemi seçildi,Satırın mali boyutlarına kontrol amaçlı gelinir.,Mali_Islemler
+Mali boyutlar kime göre güncellenir?,Mali işlem yapıyorum,"Mali boyutlar talebi açan kişiye göre değil, seçilen kişiye göre güncellenecektir.",Mali_Islemler
+Çok satırlı SOT'larda satır bazlı değişiklik nasıl yapılır?,SOT işlemi yapıyorum,Değişiklik yapılacak satırın ÇALIŞAN bölümüne gelinir ve ilgili kişi seçilir. Satırın mali boyutları seçilen kişiye göre güncellenir.,SOT_Islemleri
+İrsaliyelere erişim adımlarını açıklayın.,Satış Yönetimi modülünde irsaliyelere ulaşmanın yolu nedir?,Satış Yönetimi modülünde Sorgulamalar başlığı altından Günlükler sekmesine girilir ve Sevk irsaliyesi yolu izlenerek tüm irsaliyelere ulaşılır.,Stok_Yonetimi
+İrsaliye silme işleminin nasıl başlatıldığını açıklayın.,İrsaliye silme buton isimleri ve süreci nasıldır?,İrsaliyelerde 'Madde Gereksinimi İptali' veya 'İptal' butonuna basılarak silme işlemi başlatılır. Butona basıldıktan sonra çıkan uyarıda Tamam seçilerek devam edilir.,Genel
+İrsaliyeleri nasıl silerim?,İşlem adımlarını öğrenmek istiyorum,Satış Yönetimi modülünde Sorgulamalar başlığı altından Günlükler sekmesinden Sevk irsaliyesi yolu izlenerek tüm irsaliyelere ulaşılır. İrsaliyelerde “Madde Gereksinimi İptali” veya “İptal” adlı butona basılarak İrsaliye Silme işlemi gerçekleşmektedir.,Stok_Yonetimi
+İrsaliye iptal nedeninin nasıl seçildiğini açıklayın.,İptal işlemi sırasında neden seçimi nasıl yapılır?,İptal işlemine devam edildikten sonra önceden tanımlanmış nedenlerden biri seçilir ve OK butonuna basılır.,Genel
+İrsaliye silme işleminin tamamlandığını belirten mesajı ve sayfanın güncellenmesini açıklayın.,Silme işlemi sonrası hangi mesaj görülür ve liste nasıl güncellenir?,Silme işlemi tamamlandığında 'İrsaliye İptal edildi!' mesajı gösterilir. Silinen kaydın listeden kalkması için sayfa Ctrl+F5 ile yenilenmelidir.,Genel
+Silinmiş irsaliye kayıtlarının veritabanı günlüklerinden nasıl görüntülendiğini açıklayın.,Silinen irsaliye log kaydı nereden görüntülenir?,Satış Yönetimi modülünde Sorgulamalar > Veritabanı > Veritabanı günlükleri yolu izlenir. 'Referans tablosu kodu' filtrelenerek Sevk İrsaliyelerine ait değişiklik kayıtları listelenebilir.,Stok_Yonetimi
+Silinmiş kaydın detaylarına nasıl erişileceğini açıklayın.,Log içerisinde silinen irsaliyenin detayları nereden görülür?,Kaydın satırı seçildikten sonra 'Geçmiş' sekmesinden detaylara erişilir. Ayrıca sağ taraftaki bar kaydırılarak tüm bilgilere ulaşılır. Log tablosunda silen kullanıcı ve silme zamanı da kayıtlıdır.,Sistem_Ayarlari
+Faturalanmış irsaliyelerde iptal koşullarını açıklayın.,Günlük sipariş türünde fatura kesilmiş bir irsaliye iptal edilebilir mi?,"Sipariş türü 'Günlük' olan irsaliyelerde fatura kesilmişse İptal butonuna basılabilir, ancak irsaliyeye bağlı fatura mevcutsa iptal edilemez.",Stok_Yonetimi
+Satış siparişi türündeki irsaliyelerin iptal durumunu açıklayın.,Satış siparişi tipindeki irsaliyeler faturalanmışsa iptal edilebilir mi?,Hayır. Sipariş türü 'Satış siparişi' olan irsaliyeler faturalanmış ise 'İptal' butonu inaktif olur ve işlem yapılamaz.,Stok_Yonetimi
+Projeye bağlı Satınalma Ön Talebi oluşturma adımlarını açıklayın,Satınalma ön talebi hangi modülden ve nasıl proje ile ilişkilendirilir?,Proje Yönetimi > Ortak > Tüm Projeler yolundan ilgili projeye girilir. Yönet > Madde Görevi > Satınalma Ön Talep alanından yeni talep proje ile ilişkilendirilerek açılır ve bağlı olduğu proje seçilir.,SOT_Islemleri
+Satınalma ön talep satırında mali boyutların nasıl seçildiğini açıklayın,Talebin doğru masraf merkezine gitmesi nasıl sağlanır?,Satırlar girildikten sonra Mali Boyutlar bölümünden Proje ve Faaliyet Merkezi seçilerek talebin doğru masraf merkezine gitmesi sağlanır.,Mali_Islemler
+Satıcı avans tanımları için ilk kurulum adımını açıklayın,Satıcı avans yetkilendirmesi hangi alandan yapılır?,Borç Hesapları > Kurulum > Borç Hesapları Parametreleri ekranında 'Satıcı avans yetki grubu (RHB)' alanında kullanıcı grubu tanımlanır.,Sistem_Ayarlari
+Satıcı avans tanımlama ekranındaki alanların kullanımını açıklayın,Satıcı avans tanımları ekranında hangi bilgiler girilir?,"Satıcı hesabı, açıklama, para birimi ve para birimi tutarı girilir. İsteğe bağlı olarak satınalma siparişi ilişkilendirilebilir. Bordro numarası sistem tarafından otomatik doldurulur.",Genel
+Satıcı avans tanımlarının ödeme günlüğüne nasıl aktarılacağını açıklayın,Satıcı avans kayıtları ödeme günlüğüne nasıl entegre edilir?,Borç Hesapları > Günlükler > Ödeme Günlüğü içine girilir. Ödeme Teklifi sekmesinden Satıcı Avans Tanımları (RHB) seçilir ve kayıtlar seçilerek 'Kayıtları oluştur' butonuyla entegre edilir.,Genel
+Ödeme günlüğünde manuel değişiklik yapılırsa ne olduğunu açıklayın,Günlükte hesap veya tutar alanı değiştirilirse ne olur?,Sistem hata mesajı verir ve değişikliğe izin vermez. IBAN otomatik çekilir ve hareket metnine satıcı adı gelir.,Genel
+Enflasyon muhasebesi için gerekli parametre kurulumunu açıklayın,Sabit kıymet enflasyon düzeltmesi için hangi alanlar doldurulmalıdır?,"Enflasyon muhasebesi parametreleri ekranında 'Aktif' seçeneği açılır, günlük adı seçilir, sabit kıymet değer ve amortisman tip seçimleri belirlenir.",Mali_Islemler
+Yurt içi ÜFE oranlarının nereden tanımlandığını açıklayın,ÜFE oranları hangi ekrandan girilir?,Enflasyon Muhasebesi > Kurulum > Yurt içi ÜFE oranları tablosu ekranından ilgili dönem oranları girilir.,Mali_Islemler
+Sabit kıymet nakil profili ayarlarını açıklayın,Enflasyon düzeltmesine ilişkin nakil profili nerede tanımlanır?,Enflasyon Muhasebesi > Kurulum > Sabit Kıymet Nakil Profilleri ekranında enflasyon düzeltmesi ve amortisman düzeltmesi ayarları yapılır.,Mali_Islemler
+Enflasyon düzeltmesi veri toplama adımlarını açıklayın,Sabit kıymet enflasyon düzeltmesine başlarken hangi işlem yapılır?,Enflasyon Muhasebesi > Ortak > Sabit Kıymet Enflasyon Düzeltmesi ekranında 'Veri topla' butonuna basılır ve tarih + filtre seçilerek veriler çekilir.,Mali_Islemler
+Enflasyon düzeltmesi katsayısının nasıl hesaplandığını açıklayın,Enflasyon düzeltme katsayısı formülü nedir?,Katsayı = Enflasyon düzeltme tarihindeki ÜFE / Son enflasyon düzeltme tarihindeki ÜFE olarak hesaplanır. Eğer önceki düzeltme yoksa alım tarihi baz alınır.,Genel
+Sabit kıymet ve amortisman düzeltilmiş değerlerinin hesaplamasını açıklayın,Düzeltilmiş sabit kıymet ve amortisman değerleri nasıl hesaplanır?,Sabit Kıymet Düzeltilmiş Değeri = Sabit Kıymet Değeri × Katsayı. Fark = Düzeltilmiş Değer – Orijinal Değer. Amortisman için de aynı yöntem ayrılmış amortisman üzerinden uygulanır.,Mali_Islemler
+Enflasyon düzeltmesinin deftere nakil adımını açıklayın,Hesaplanan farklar sisteme nasıl işlenir?,"Silinecek satırlar 'Sil' butonu ile kaldırılır, ardından 'Deftere naklet' ile sabit kıymet ve amortisman düzeltme farkları muhasebeleştirilir.",Mali_Islemler
+İnsan Kaynakları modülünde ceza kaydı ekleme adımlarını açıklayın,Ceza kaydı hangi modülde nasıl eklenir ve bilgiler girilir?,İnsan Kaynakları > Ortak > Ödünç Verilen Araçlar ekranına Ceza Kaydı butonu eklenmiştir. Butona basıldığında açılan diyalogda ceza bilgileri girilerek Ok denir. Ceza Numarası alanı eklenmiş ve Ceza Kayıtları bölümü oluşturulmuştur.,Arac_Yonetimi
+Tüm ceza kayıtlarının görüntülenmesini açıklayın,Kayıtlı cezalar nasıl görüntülenir?,İnsan Kaynakları > Ortak > Ödünç Verilen Ekipmanlar altında Trafik Ceza Kayıtları bölümü eklenmiştir ve tüm ceza kayıtları burada listelenir.,Genel
+Normal alım proje geliştirmesini açıklayın,Normal alım tipinde proje oluşturma süreci nasıl işler?,"Satınalma Talepleri > Tüm Satın Alma Talepleri başlığına girilir, ilgili müdürlük seçilir. Alım tipi Normal ise 'Projeli Mi?' alanı işaretlenmeden süreç devam eder. Proje oluşturulmak istenirse işaretlenir ve İhale Çıkış Belgesi ile proje süreci başlatılır. İşaretlenmeden belgeye basılırsa uyarı alınır; işaretli iken sipariş oluşturulmaya çalışılırsa da uyarı alınır.",Proje_Yonetimi
+Kolay Mutabakat entegrasyon adımlarını açıklayın,Mutabakat raporlarının Kolay Mutabakat programına entegrasyonu nasıl yapılır?,"Genel Muhasebe > Dönemsel > Mutabakat (Rehber) > Kurulum > Entegrasyon Parametreleri ekranına gidilir. Genel alanında dosya yolu ve aktif/pasif durumu tanımlanır. Kullanıcılar alanında gönderim yapacak kullanıcı tanımlanır. Mutabakat raporları Mutabakat (Rehber) > Müşteri/Tedarikçi mutabakat başlığı yolu ile Entegrasyonu başlat butonuna basılarak Kolay Mutabakat programına entegre edilir. Durum Axapta üzerinde sıraya alındı olur ve belirli aralıklarla yüklenir. Tamamlandı durumu ise entegrasyonun sorunsuz tamamlandığını gösterir. Hata veren satırlar, hata mesajlarıyla birlikte görüntülenir.",Mali_Islemler
+Tesisler arası transfer işlemini açıklayın,Tesisler arası transfer işlemi nasıl yapılır ve yetki kontrolleri nelerdir?,"Satınalma Yönetimi > Kurulum > Tesis – Ambarcı Eşleştirme ekranında transfer yetkisi kontrol edilir. Transfer emirleri Stok ve Depo Yönetimi > Dönemsel > Transfer Emirleri ekranından Yeni butonuna tıklanarak oluşturulur. STRF kaydında ambarlar seçilir, ürünler eklenir ve Şimdi Sevk Et kısmına miktar yazılır. Deftere Nakil sekmesinden Sevk Transfer Emrine basılır, plaka seçilir ve Satırları Düzenle işaretlenir. OK ile ürün hedef ambara düşer, stok durumu güncellenir.",Stok_Yonetimi
+Stok Transfer Günlüğü yetkisini açıklayın,Stok transfer günlüğü yetkisi ile transfer işlemi nasıl yapılır?,"Stok ve Depo Yönetimi > Günlükler > Transfer ekranına gidilir. Yeni butonuna tıklanır ve Satırlar sekmesine geçilir. Malzeme kodu, ilk ve son ambar bilgileri ile seri numaraları girilir. Deftere Nakil butonuna basıldığında stok transferi onaylanır ve sistemde kayıtlı hareketler görüntülenebilir.",Stok_Yonetimi
+Teslimatın başka tesise yapılmasını açıklayın,İrsaliyesiz stok aktarımı nasıl gerçekleştirilir?,"Fiziksel taşıma yapılmadan, yalnızca sistemsel stok aktarımı gerekiyorsa irsaliyesiz stok aktarımı uygulanır ve stoklar sistem üzerinden aktarılır.",Stok_Yonetimi
+Karşı taraf onayı olmadan STRF aktarımını açıklayın,Tek kullanıcı ile transfer ve kabul süreci nasıl tamamlanır?,20214 numaralı ambardan 10314 numaralı ambara transfer yetkisi bulunan kullanıcı hem gönderim hem kabul işlemini tek başına yapabilir. Sistem transferi otomatik olarak sonuçlandırır.,Stok_Yonetimi
+Teslimat bakiyesi ve proje kopyalama işlemlerini açıklayın,Proje kopyalama ve teslimat bakiyesi aktarımı nasıl yapılır?,"Proje Yönetimi ve Muhasebe > Ortak > Projeler > Tüm Projeler alanına girilir. Kopyalanacak proje seçilir, Proje > Proje kopyala ile İleri butonuna basılır. Proje parametreleri seçilir, adlandırma yapılır ve Genel Bilgileri Kopyala, Adresi Kopyala, Sıralamayı ve Boyutu Kopyala, İlişkileri Kopyala sekmeleri tamamlanır. Son bölümde Tamamlandı ile işlem bitirilir. Axapta sistemi projeleri otomatik oluşturur.",Mali_Islemler
+İrsaliyeleri ve siparişleri kopyalamayı açıklayın,Borçlu projeden irsaliye ve sipariş satırları yeni projeye nasıl aktarılır?,"Borçlu projeye girilir, kopyalanacak alt proje seçilir. İşlevler > İhaleye Mal Verme Siparişleri ile ilgili İMV’ler görüntülenir. Seçilen satırlar Satış Siparişi Oluştur (Seçimli) ile yeni projeye aktarılır. Başlangıç ve Bitiş tarihleri girilir, Getir (Hakediş Olmayan) ile irsaliyeler listelenir, Tümünü Seç ve OK ile aktarma tamamlanır.",Stok_Yonetimi
+Üretim malzeme çekme listeleri ve santral dağıtım kayıtlarını açıklayın,Malzeme çekme listeleri santral kayıtları üzerinden nasıl sarf edilir?,"Üretim Kontrolü > Ortak > Üretim Yürütme > Santral Kayıtları açılır. Yeni butonuna tıklanır, tarih, vardiya ve iş merkezi grubu bilgileri girilir. Filtreler ile sorgulama yapılır. Toplam malzeme ihtiyacı sistem tarafından listelenir, manuel tüketim girilebilir. Onayla ve Dağıt butonları ile tüketim ve malzeme çekme listeleri tamamlanır. Deftere nakletme seçeneği manuel veya otomatik yapılabilir.",Uretim_Surecleri
+Bakım siparişleri raporunu açıklayın,Bakım siparişleri raporu hazırlanırken hangi bilgiler kullanılır?,"Filtreleme BKS numarasına, tarih aralığına ve maliyet merkezine göre yapılır. Tablo BKS numarası, başlangıç/bitiş tarihi, bakım süresi, bakım yapan personel ve şeflik bilgilerini içerir. Kullanıcı Excel’e aktararak aylık analiz ve raporlama yapabilir.",Mali_Islemler
+Satınalma talepleri mali boyut güncellemesini açıklayın,Satınalma taleplerinde mali boyutlar nasıl güncellenir?,"SOT açılır, yeni ekle ile Çalışan seçilir, Satır Ekle ile ilgili hizmet kalemi seçilir ve mali boyutlar kontrol edilir. Çok satırlı taleplerde her satır için Çalışan seçimi yapılarak mali boyutlar güncellenir.",SOT_Islemleri
+Sözleşmede süre uzatımını açıklayın,Proje sözleşmesinde süre uzatma işlemi nasıl yapılır?,"Proje Yönetimi ve Muhasebe > Ortak > Projeler > Tüm projeler alanına gidilir. Proje seçilir, Sözleşme > Artışlar > Süre Uzatımı açılır. Yeni butonuna basılır, süre, karar tarihi ve numarası girilir, Onay Durumu güncellenir ve CTRL+S ile kaydedilir.",Mali_Islemler
+Fatura döküm cetvelini açıklayın,E-Fatura modülünde döküm cetveli nasıl oluşturulur?,"E-Fatura Entegrasyonu > Ortak > Gelen Faturalar > Döküm Cetveli butonu ile fatura seçilir. Onayla butonuna basılır, yazdır seçilir ve OK denilir. Mali İşler Müdürlüğü hangi faturanın hangi günlük numarası ile teslim edildiğini takip edebilir.",Mali_Islemler
+Fason işçilik yaptırılan mamul kurulumunu açıklayın,Fason işçilik süreci ve ERP sisteminde kurulumu nasıl yapılır?,"Fason işçilik, firmanın kendi tesis yetersizliğinden dolayı ürünlerini başka firmanın tesisinde üretmesidir. A madde kodlu yarı mamul, B madde kodlu malzeme ile fason firmaya gönderilir ve C işçilik madde koduyla işlem görür. B madde stokta görünür, fason işçilik yapılan firma İSTON AŞ’ye irsaliye gönderir. C işçilik koduyla gönderilen irsaliyedeki miktar, A ürününe ait BOM birim gereksinimine oranlanır ve ERP’de gerekli kurulumlar yapılır.",Stok_Yonetimi
+"A, B ve C madde kodlarını oluşturmayı açıklayın",Fason işçilik için madde kodları nasıl oluşturulur?,"A, B ve C madde kodları oluşturulurken Satınalma Statüsü KARANTİNA seçilmelidir.",Genel
+"A, B ve C madde kodlarının kategorilerini oluşturmayı açıklayın",Madde kodlarının kategorileri nasıl tanımlanır?,C madde kodunun kategorisinde X alanında kullanıcı grubu seçimi yapılır.,Sistem_Ayarlari
+C madde kodu için reçete oluşturmayı açıklayın,İşçilik reçetesi nasıl tanımlanır?,Reçetede İşçilik Reçetesi seçimi yapılır ve C madde kodu için tanımlama tamamlanır.,Genel
+Mamül-yağı mamul kategori eşlemesini açıklayın,Mamül ve yarı mamul kategorileri nasıl eşlenir?,Mamül ve yarı mamul kategorileri eşlemesi yapılır.,Genel
+A madde koduyla malzeme ihtiyaç plan formunu açmayı açıklayın,Malzeme ihtiyaç plan formu nasıl açılır?,A madde kodu kullanılarak Malzeme İhtiyaç Plan Formu açılır.,Genel
+Malzeme ihtiyaç formunda madde yerine işçiliği seçmeyi açıklayın,Satır seçiminde işçilik nasıl atanır?,Malzeme İhtiyaç Formunun satırlarında madde yerine işçilik seçilir.,Genel
+Gelen Fatura Satıcı Filtreleme,Gelen faturalar listesinde satıcı hesabına göre filtreleme nasıl yapılır?,E-Fatura Entegrasyonu modülünden Ortak’ta yer alan Gelen Faturalar listesinde Satıcı Hesabı kısmından ister Satıcı Adı ister Satıcı Kodu ile filtreleme yapılarak istenilen bilgilere ulaşılabilir.,Entegrasyonlar
+Axapta Sistemi 2. Kalite Madde kodlarına Stok Giriş ve Çıkış Dokümanı,470’li 2. kalite madde kodlarına stok girişi ve çıkışı nasıl yapılır?,"470’li 2. kalite madde kodlarına hurda statüsünden çıkış ve stok girişi için Stok ve Depo Yönetimi modülünde Günlükler sekmesi altında Madde Hareketleri bölümüne gidilerek Stok Transferi (Reçete) alanı açılır. New (Yeni) butonuna basılır, adı alanı recete seçilir ve açıklama girilir. Satırlar kısmından giriş yapılır, stok girişi +, çıkış – olarak belirtilir ve tesis, ambar ve kalite statüsü doğru şekilde seçilir.",Stok_Yonetimi
+Axapta Sistemi Stok Giriş ve Çıkış Dokümanı,Yeni madde kodu tanımlama ve stok transferi nasıl yapılır?,"Yeni bir madde kodu tanımlandığında veya ambarlar arası stok transferi yapılacağında Stok ve Depo Yönetimi modülünde Günlükler sekmesi altındaki Madde Hareketleri bölümünden Stok Transferi (Reçete) alanı açılır, New (Yeni) butonuna basılır, adı alanı recete seçilir, açıklama girilir, satırlar kısmından giriş yapılır, giriş +, çıkış – olarak ve tesis, ambar, kalite statüsü doğru şekilde seçilir.",Stok_Yonetimi
+Madde Grubu Kısıtlaması,Stok hareketlerinde madde grubu kısıtlaması nasıl uygulanır?,"Stok ve Depo Yönetimi modülünde Kurulum menüsünden Günlükler bölümüne gidilir, Hareket günlüğünde kullanılmayacak madde grupları alanına yeni kayıt eklenir. Günlük oluşturulduğunda parametrelerde belirlenen madde grubuna ait madde seçilirse sistem kullanıcıya uyarı verir.",Stok_Yonetimi
+Stoklardan Ürün Çıkışı ve Stoklara Ürün Girişi Talimatı,Stok giriş ve çıkış işlemleri nasıl yapılır?,"Stok giriş ve çıkışları için Axapta E.R.P. sistemi üzerinden kullanıcıya stok transfer günlüğü yetkilendirmesi yapılır. Stok ve Depo Yönetimi modülünden Günlükler sekmesinde Madde Hareketleri ve Stok Transferi (Reçete) alanlarına gidilir. New (Yeni) butonuna basılır, adı recete seçilir, açıklama girilir. Satırlar kısmından giriş yapılır, giriş +, çıkış – olarak belirtilir, tesis, ambar ve kalite statüsü doğru seçilir, Deftere Naklet butonuna basılır. Stokların giriş ve çıkışı tamamlanır ve ürün reçetesi satır işareti korunur.",Stok_Yonetimi
+İnaktif ne demektir?,,"Kullanılamaz, pasif, tıklanamaz durumda olması demektir.",Tanimlar
+STRF ne anlama gelir?,,Stok Transfer emri anlamına gelir.,Stok_Yonetimi
+Reserve stok ne demektir?,Stok işlemi yapacağım,"Fiziksel olarak ambarda değil, sistem üzerinde rezerve edilmiş, bekleyen stok durumudur.",Stok_Yonetimi
+İMV'nin açılımı nedir?,,İhaleye Mal Verme siparişi.,Tanimlar
+Hakediş ne demektir?,,Tamamlanan iş miktarı karşılığında talep edilen ödeme belgesidir.,Tanimlar
+m³ ne anlama gelir?,Santral kayıtlarında,"Metreküp, hacim ölçü birimidir.",Genel
+MÇL ne anlama gelir?,,Malzeme Çekme Listesi.,Uretim_Surecleri
+BKS ne demektir?,,Bakım Siparişi.,Tanimlar
+Mali boyutlar nedir?,SOT açıyorum,"Maliyet merkezi, proje, departman gibi mali raporlama ve analiz için kullanılan boyutlardır.",Mali_Islemler
+Ctrl+F5 kısayolu ne işe yarar?,,Sayfayı yenilemek ve güncel verileri görmek için kullanılır.,Genel
+ÜFE ne anlama gelir?,,Yurt İçi Üretici Fiyat Endeksi.,Genel
+Enflasyon düzeltmesi neden yapılır?,,Mali tabloların enflasyonun etkilerini yansıtması ve gerçek değerleri göstermesi için yapılır.,Mali_Islemler
+Bordro numarası ne demektir?,Satıcı avans tanımlarında,Avans tanımının günlükle ilişkilendirilmesini sağlayan sistemin verdiği numaradır.,Tanimlar
+RHB ne anlama gelir?,,Özel bir geliştirme kodu veya modül kısaltmasıdır.,Genel
+Talimat IBAN nedir?,,Ödeme yapılacak satıcının banka hesap numarası (IBAN) bilgisidir.,Tanimlar
+Hareket metni nedir?,Ödeme günlüğü satırındayım,İşlem açıklaması veya satıcı adı gibi bilgilerin yer aldığı alandır.,Tanimlar
+Veritabanı günlükleri ne için kullanılır?,,Sistemde yapılan değişikliklerin kim tarafından ne zaman yapıldığını izlemek için kullanılır.,Genel
+Geçmiş sekmesi ne gösterir?,,Bir kaydın önceki durumları ve değişiklik geçmişini gösterir.,Genel
+SOT nasıl düzenlerim?,SOT işlemi yapıyorum,“Satınalma Yönetimi” modülünden “Ortak” sekmesinin altında “Satınalma Ön Talepleri (Tümü)” nden listede değiştirilecek SOT seçilip tıklanır. Açılan ekrandan değiştirilecek alanın üzerine gelinir sağ tıklayıp personalise(kurulum) seçilir. Oradan tablo adına ve ilgili alan adına bakılır. “Kullanıcı kurulumu” ekranından “Bilgi ”ye gelinerek “Düzenle” ye basılarak arka tabloya gidilir. Değiştirilecek olan SOT numarası SOT numaraları sütununda CTRL + G ile aranılarak düzenleme işlemi yapılır.,SOT_Islemleri
+Siparişe bağlanmamış ve talebe aktarılmamış SOT'ların yeniden işlem görme amacını açıkla.,Mevcut SOT üzerinden yeni bir SOT açılması ve onay sürecine sunulması hedeflenmektedir.,"Siparişe bağlanmamış ve talebe aktarılmamış SOT’lar, mevcut kayıt üzerinden yeni bir SOT oluşturulup tekrar onay silsilesine gönderilebilecek şekilde düzenlenebilir. Amaç, mevcut SOT’u temel alarak hızlıca yeni bir SOT açmaktır.",SOT_Islemleri
+SOT değiştirme ekranının hangi modülden açıldığını açıkla.,Satınalma Yönetimi modülünden erişim sağlanmaktadır.,"Değişiklik yapılacak SOT, Satınalma Yönetimi > Ortak > Satınalma Ön Talepleri (Tümü) yolundan seçilerek açılır.",SOT_Islemleri
+SOT üzerinde değiştirilmek istenen alanın tablo ve alan adını bulma adımlarını açıkla.,Alan üzerinde sağ tık personalise kullanılır.,"SOT üzerinde değiştirilecek alanın üzerine gelinir, sağ tık yapılarak Personalise (Kurulum) seçilir ve buradan tablo adı ile alan adı görüntülenir.",SOT_Islemleri
+Tabloya erişim ve düzenleme ekranına nasıl gidilir?,Kullanıcı kurulumu ekranından bilgi düzenle seçilir.,Personalise ile tablo adı tespit edildikten sonra Kullanıcı kurulumu ekranında Bilgi > Düzenle adımları izlenerek arka tablo düzenleme ekranına geçilir.,Sistem_Ayarlari
+SOT numarasına göre kayıt bulup düzenleme işlemi nasıl yapılır?,CTRL + G ile arama yapılır ve kayıt güncellenir.,Açılan tabloda SOT numaraları sütununda CTRL + G ile ilgili SOT numarası aranır ve bulunan kayıt üzerinden düzenleme yapılır.,SOT_Islemleri
+Kullanıcılara yetki verme işlemi hangi modülden başlatılır?,Sistem yönetimi modülü kullanılır.,Yetkilendirme işlemi Sistem yönetimi modülü üzerinden başlatılır.,Sistem_Ayarlari
+Kullanıcı gruplarına erişim için izlenen adım nedir?,Ortak sekmesi altındaki Kullanıcı Grupları seçilir.,Sistem yönetimi > Ortak > Kullanıcı Grupları adımları izlenir.,Sistem_Ayarlari
+Kullanıcıya yetki ataması nereden yapılır?,Kullanıcılar bölümünden yetki verilir.,“Sistem yönetimi” modülünden “Ortak” sekmesinin altındaki “Kullanıcı Grupları” ndan “Kullanıcılar” dan istenilen yetki verilir.,Sistem_Ayarlari
+bt ambarından sot çıkışı nasıl gerçekleştirilir?,SOT işlemi yapıyorum,"Satın alma yönetimi modülüne girilir. “Ortak” kısmından “Satınalma ön talepleri(Tümü)” bölümüne tıklanır. Sol üst köşeden Satınalma ön talebi Yeni butonuna basılır. Açılan sekmede talep türü alanında “malzeme talebi”, ürünler bilgi işlem ambarından çıkacağı için talep tipi alanında “ambardan talep”, talep edilen departman alanında “satınalma” seçilir. Açılan SOT’lar tesis koduna göre ambarı 22 Bilgi İşlem Ambarı olacak şekilde açılmalıdır. Verilen ürün ne kadar ise ambardan karşılanacak miktar kısmına o rakam yazılır. Daha sonra sol kutucuktan ilgili satırlar seçilir ve üst kısımda bulunan “ambardan karşıla” butonuna basılır. Ambardan karşıla butonundan sonra işlem onaylanır ve Teslim alan kişi alanına, ürün kime teslim edilecek ise o kişinin ismi gelir “OK”a basılır ve SOT çıkışı tamamlanmış olur.",SOT_Islemleri
+bt ambarından sot çıkışı adımları nelerdir?,SOT işlemi yapıyorum,"Satın alma yönetimi modülüne girilir. “Ortak” kısmından “Satınalma ön talepleri(Tümü)” bölümüne tıklanır. Sol üst köşeden Satınalma ön talebi Yeni butonuna basılır. Açılan sekmede talep türü alanında “malzeme talebi”, ürünler bilgi işlem ambarından çıkacağı için talep tipi alanında “ambardan talep”, talep edilen departman alanında “satınalma” seçilir. Açılan SOT’lar tesis koduna göre ambarı 22 Bilgi İşlem Ambarı olacak şekilde açılmalıdır. Verilen ürün ne kadar ise ambardan karşılanacak miktar kısmına o rakam yazılır. Daha sonra sol kutucuktan ilgili satırlar seçilir ve üst kısımda bulunan “ambardan karşıla” butonuna basılır. Ambardan karşıla butonundan sonra işlem onaylanır ve Teslim alan kişi alanına, ürün kime teslim edilecek ise o kişinin ismi gelir “OK”a basılır ve SOT çıkışı tamamlanmış olur.",SOT_Islemleri
+sot çıkışını tamamlamak için son adım ne demektir?,Teslim alan kişi bilgisi geldi,OK'a basılır ve SOT çıkışı tamamlanmış olur.,SOT_Islemleri
+sot çıkışını tamamlamak için son adım tanımı nedir?,Teslim alan kişi bilgisi geldi,OK'a basılır ve SOT çıkışı tamamlanmış olur.,SOT_Islemleri
+genel muhasebe modülünde entegrasyon parametreleri nerede yer alır?,,Sağ tarafta bulunan Dönemsel başlığı altındaki Kurulum alanında Entegrasyon Parametrelerine tıklanır.,Mali_Islemler
+genel muhasebe modülünde entegrasyon parametreleri hangi bölümde bulunur?,,Sağ tarafta bulunan Dönemsel başlığı altındaki Kurulum alanında Entegrasyon Parametrelerine tıklanır.,Mali_Islemler
+batch ne demektir?,,"Batch, zamana bağlı olarak belirli bir amaç için çalışan kod kümesidir.",Sistem_Ayarlari
+batch tanımı nedir?,,"Batch, zamana bağlı olarak belirli bir amaç için çalışan kod kümesidir.",Sistem_Ayarlari
+sistem yönetimi modülünde toplu i̇şler seçeneği nerede yer alır?,,Sorgulamalar alanı altında yer alan Toplu İşler seçeneği açılır.,Genel
+sistem yönetimi modülünde toplu i̇şler seçeneği hangi bölümde bulunur?,,Sorgulamalar alanı altında yer alan Toplu İşler seçeneği açılır.,Genel
+batch düzenlemede ilk adım ne demektir?,Toplu İşler ekranındayım,Düzenlenmek istenen batch listede bulunur ve üzerine tıklanır.,Sistem_Ayarlari
+batch düzenlemede ilk adım tanımı nedir?,Toplu İşler ekranındayım,Düzenlenmek istenen batch listede bulunur ve üzerine tıklanır.,Sistem_Ayarlari
+batch kodunda düzenlenecek alan nerede yer alır?,Batch kodu açıldı,Sol taraftaki sendmail alanından ilgili kod satırları bulunur ve içerik düzenlenir.,Sistem_Ayarlari
+batch kodunda düzenlenecek alan hangi bölümde bulunur?,Batch kodu açıldı,Sol taraftaki sendmail alanından ilgili kod satırları bulunur ve içerik düzenlenir.,Sistem_Ayarlari
+mali dönem ne demektir?,Mali işlem yapıyorum,Her ay bir mali dönem olarak kabul edilir.,Mali_Islemler
+mali dönem tanımı nedir?,Mali işlem yapıyorum,Her ay bir mali dönem olarak kabul edilir.,Mali_Islemler
+mali dönem hangi durumda kapatılır?,Mali işlem yapıyorum,"Tüm adımlar tamamlandıktan sonra, ilgili aya ait mali dönem kapatılır.",Mali_Islemler
+mali dönem hangi koşulda kapatılır?,Mali işlem yapıyorum,"Tüm adımlar tamamlandıktan sonra, ilgili aya ait mali dönem kapatılır.",Mali_Islemler
+mali dönem kapatma uygulamasının amacı ne demektir?,Mali işlem yapıyorum,Geçmiş dönemlere müdahale edilmesini önleyerek mali tutarlılığı ve veri bütünlüğünü korumaktır.,Mali_Islemler
+mali dönem kapatma uygulamasının amacı tanımı nedir?,Mali işlem yapıyorum,Geçmiş dönemlere müdahale edilmesini önleyerek mali tutarlılığı ve veri bütünlüğünü korumaktır.,Mali_Islemler
+"SOT açarken ""Bütçe yetersiz"" hatası aldım, ne yapmalıyım?",Normal alım tipi seçtim,Bütçe Onay Belgeleri menüsünden ilgili bütçeyi kontrol edin. Bütçe tükenmişse yeni bütçe talebi oluşturmanız gerekir.,SOT_Islemleri
+"Stok transfer ederken ""Yetki yetersiz"" uyarısı alıyorum",Ambarlar arası transfer yapıyorum,Satınalma Yönetimi > Kurulum > Tesis-Ambarcı Eşleştirme ekranından transfer yetkisi olup olmadığını kontrol edin.,Stok_Yonetimi
+"İrsaliye silemiyorum, butona tıklayamıyorum",Satış siparişi türündeki irsaliye faturalaşmış,Faturalanmış satış siparişi irsaliyeleri iptal edilemez. İptal butonu inaktif durumda olur.,Stok_Yonetimi
+Mali dönem kapatılamıyor hata veriyor,Muhasebe Dönemleri ekranındayım,MaliTakvim kullanıcı grubuna üye olup olmadığınızı kontrol edin. Bu yetki olmadan dönem kapatamazsınız.,Mali_Islemler
+Proje kopyalama işlemi yarıda kesildi,Yaklaşık 1 saat sonra bağlantım koptu,Proje kopyalama işlemini terminal sunucu üzerinden yapmanız önerilir. Bağlantı koparsa bile arka planda devam eder.,Proje_Yonetimi
+Transfer emri ile stok transfer günlüğü arasındaki fark nedir?,İki yöntem arasında seçim yapacağım,"Transfer emri tesisler arası fiziksel taşıma içindir ve irsaliyeli yapılır. Stok transfer günlüğü ise irsaliyesiz, sadece sistem üzerinden yapılan transferlerdir.",Stok_Yonetimi
+Ambardan talep ile stoklardan talep arasındaki fark?,"SOT açıyorum, talep tipi seçeceğim","Ambardan talep: Ürün ambardan karşılanır. Stoklardan talep: Ürün henüz stokta yoktur, tedarik edilecektir.",SOT_Islemleri
+AOT ile Tablolar ekranı arasında ne fark var?,Sistem geliştirme yapacağım,"AOT (Application Object Tree) geliştiriciler için kod, class, form düzenleme ortamıdır. Tablolar ekranı ise veri görüntüleme ve düzenleme içindir.",Sistem_Ayarlari
+SOT nedir?,,Satınalma Ön Talebi kısaltmasıdır. Ambardan ürün çıkışı için kullanılan talep formudur.,SOT_Islemleri
+Nasıl açılır?,SOT açmak istiyorum,Satınalma Yönetimi modülünden Ortak > Satınalma Ön Talepleri (Tümü) > Yeni butonuna basarak açılır.,SOT_Islemleri
+Hangi alanlar doldurulmalı?,SOT formu açıldı,"Talep türü (Malzeme talebi), Talep tipi (Ambardan talep), Talep edilen departman (Satınalma) alanları doldurulmalıdır.",SOT_Islemleri
+Proje nasıl kopyalanır?,,Proje Yönetimi ve Muhasebe > Tüm Projeler > Proje seç > Proje kopyala seçeneğinden kopyalanır.,Proje_Yonetimi
+Ne kadar sürer?,Proje kopyalama başlattım,Yaklaşık 1.5-2 saat sürer. Bu süre boyunca başka işlem yapmamanız önerilir.,Proje_Yonetimi
+Bağlantım koparsa ne olur?,Endişeleniyorum,Terminal sunucu üzerinden işlem yaparsanız bağlantı koparsa bile arka planda devam eder.,Proje_Yonetimi
